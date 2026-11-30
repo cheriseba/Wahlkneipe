@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "version": 1,
+    "createdAt": "2026-08-23T00:51:46.664Z",
+    "updatedAt": "2026-08-23T12:45:30.025Z",
+    "activeSessionId": "1787489041846-07pd7ho8",
+    "currentStartAt": "2026-08-23T12:44:01.858Z"
+  },
+  "receiptRoll": {
+    "capacity": 800,
+    "count": 90,
+    "resets": 0,
+    "lastResetAt": null
+  },
+  "games": {
+    "totalValid": 0,
+    "byVariant": {},
+    "invalid": {
+      "aborted": 0,
+      "testMode": 0
+    },
+    "byElection": {},
+    "currentStart": {
+      "startedAt": "2026-08-23T12:45:30.021Z",
+      "totalValid": 0,
+      "byVariant": {},
+      "invalid": {
+        "aborted": 0,
+        "testMode": 0
+      },
+      "byElection": {}
+    }
+  }
+}

@@ -1,0 +1,26 @@
+Dimension,Min,Max,Begriff
+Trocken_Suess,0,20,trocken
+Trocken_Suess,21,40,feinherb
+Trocken_Suess,41,60,halbtrocken
+Trocken_Suess,61,80,lieblich
+Trocken_Suess,81,100,süß
+Mild_Frisch,0,20,mild
+Mild_Frisch,21,40,sanft
+Mild_Frisch,41,60,lebendig
+Mild_Frisch,61,80,spritzig
+Mild_Frisch,81,100,säurebetont
+Leicht_Voll,0,20,leicht
+Leicht_Voll,21,40,schlank
+Leicht_Voll,41,60,mittelkräftig
+Leicht_Voll,61,80,kräftig
+Leicht_Voll,81,100,vollmundig
+Herb_Fruchtig,0,20,herb
+Herb_Fruchtig,21,40,erdig
+Herb_Fruchtig,41,60,neutral
+Herb_Fruchtig,61,80,fruchtig
+Herb_Fruchtig,81,100,üppig fruchtig
+Dezent_Aromatisch,0,20,dezent
+Dezent_Aromatisch,21,40,zurückhaltend
+Dezent_Aromatisch,41,60,präsent
+Dezent_Aromatisch,61,80,aromatisch
+Dezent_Aromatisch,81,100,intensiv

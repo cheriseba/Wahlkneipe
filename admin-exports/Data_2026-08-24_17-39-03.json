@@ -1,0 +1,854 @@
+{
+  "meta": {
+    "version": 1,
+    "createdAt": "2026-08-23T00:51:46.664Z",
+    "updatedAt": "2026-08-24T15:39:48.759Z",
+    "activeSessionId": "1787585944083-01cf7m1l",
+    "currentStartAt": "2026-08-24T15:39:04.093Z"
+  },
+  "receiptRoll": {
+    "capacity": 800,
+    "count": 96,
+    "resets": 0,
+    "lastResetAt": null
+  },
+  "games": {
+    "totalValid": 3,
+    "byVariant": {
+      "cocktail": 3
+    },
+    "invalid": {
+      "aborted": 0,
+      "testMode": 0
+    },
+    "byElection": {
+      "sa26": {
+        "questions": {
+          "1": {
+            "title": "Sonntagsöffnung",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 3,
+            "total": 3
+          },
+          "2": {
+            "title": "Verzicht auf digitale Endgeräte",
+            "JA": 3,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 3
+          },
+          "3": {
+            "title": "Ausbau der Windkraft",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 3,
+            "total": 3
+          },
+          "4": {
+            "title": "Ansiedlung von Rüstungsunternehmen",
+            "JA": 0,
+            "NEUTRAL": 3,
+            "NEIN": 0,
+            "total": 3
+          },
+          "5": {
+            "title": "Tempo 30 innerorts",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 3,
+            "total": 3
+          },
+          "6": {
+            "title": "Inhaftierungen vor einer Abschiebung",
+            "JA": 3,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 3
+          },
+          "7": {
+            "title": "Krankenhäuser in öffentlicher Trägerschaft",
+            "JA": 3,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 3
+          },
+          "8": {
+            "title": "Kosten für Betreuung",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 3,
+            "total": 3
+          },
+          "9": {
+            "title": "Verbotsverfahren gegen extremistische Parteien",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 3,
+            "total": 3
+          },
+          "10": {
+            "title": "Weniger Auflagen bei Nutztierhaltung",
+            "JA": 3,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 3
+          },
+          "11": {
+            "title": "Gemeinsame Schulform",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 3,
+            "total": 3
+          },
+          "12": {
+            "title": "Gasimporte aus Russland",
+            "JA": 3,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 3
+          },
+          "13": {
+            "title": "Landeseigene Wohnungsbaugesellschaft",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 3,
+            "total": 3
+          },
+          "14": {
+            "title": "Fünf-Prozent-Hürde",
+            "JA": 3,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 3
+          },
+          "15": {
+            "title": "Verlängerung der Grundschulzeit",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 3,
+            "total": 3
+          },
+          "16": {
+            "title": "Femizide in der Kriminalstatistik",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 3,
+            "total": 3
+          },
+          "17": {
+            "title": "Maßnahmen zur Erreichung der Klimaneutralität",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 3,
+            "total": 3
+          },
+          "18": {
+            "title": "Gemeinnützige Arbeit in der Grundsicherheit",
+            "JA": 3,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 3
+          },
+          "19": {
+            "title": "Verbot von Schreibweisen mit Sonderzeichen",
+            "JA": 3,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 3
+          },
+          "20": {
+            "title": "Deutschland-Ticket für Schülerinnen und Schüler",
+            "JA": 3,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 3
+          },
+          "21": {
+            "title": "Software zur Strafverfolgung",
+            "JA": 3,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 3
+          },
+          "22": {
+            "title": "Vermögenssteuer",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 3,
+            "total": 3
+          },
+          "23": {
+            "title": "Einrichtung von Drogenkonsumräumen",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 3,
+            "total": 3
+          },
+          "24": {
+            "title": "Traditionelles Familienbild",
+            "JA": 3,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 3
+          },
+          "25": {
+            "title": "Streichung der Schuldenbremse",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 3,
+            "total": 3
+          },
+          "26": {
+            "title": "Projekte gegen Rechtsextremismus",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 3,
+            "total": 3
+          },
+          "27": {
+            "title": "Planung neuer Autobahnen",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 3,
+            "total": 3
+          },
+          "28": {
+            "title": "Empfehlung der Grundschule",
+            "JA": 3,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 3
+          },
+          "29": {
+            "title": "Bezahlkarte für Asylbewerberinnen und Asylbewerber",
+            "JA": 3,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 3
+          },
+          "30": {
+            "title": "Forschung für militärische Zwecke",
+            "JA": 3,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 3
+          },
+          "31": {
+            "title": "Ausbildungsfonds",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 3,
+            "total": 3
+          },
+          "32": {
+            "title": "Demokratiebildung im Unterricht",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 3,
+            "total": 3
+          },
+          "33": {
+            "title": "Truppenübungsplatz in der Colbitz-Letzlinger Heide",
+            "JA": 3,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 3
+          },
+          "34": {
+            "title": "Wohneigentum",
+            "JA": 3,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 3
+          },
+          "35": {
+            "title": "Masern-Impfpflicht",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 3,
+            "total": 3
+          },
+          "36": {
+            "title": "Fachkräfte aus dem Ausland",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 3,
+            "total": 3
+          },
+          "37": {
+            "title": "Rückgängigmachung des Kohleausstiegs",
+            "JA": 3,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 3
+          },
+          "38": {
+            "title": "Wählen ab 16",
+            "JA": 3,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 3
+          }
+        },
+        "parties": {
+          "AfD": {
+            "totalPercentage": 300,
+            "count": 3,
+            "firstPlace": 3,
+            "secondPlace": 0,
+            "positions": {
+              "1": 3
+            }
+          },
+          "dieBasis": {
+            "totalPercentage": 174,
+            "count": 3,
+            "firstPlace": 0,
+            "secondPlace": 3,
+            "positions": {
+              "2": 3
+            }
+          },
+          "FDP": {
+            "totalPercentage": 150,
+            "count": 3,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "3": 3
+            }
+          },
+          "CDU": {
+            "totalPercentage": 141,
+            "count": 3,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "4": 3
+            }
+          },
+          "FREIE WÄHLER": {
+            "totalPercentage": 141,
+            "count": 3,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "5": 3
+            }
+          },
+          "BSW": {
+            "totalPercentage": 141,
+            "count": 3,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "6": 3
+            }
+          },
+          "Gartenpartei": {
+            "totalPercentage": 126,
+            "count": 3,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "7": 3
+            }
+          },
+          "PDF": {
+            "totalPercentage": 117,
+            "count": 3,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "8": 3
+            }
+          },
+          "Volt": {
+            "totalPercentage": 87,
+            "count": 3,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "9": 3
+            }
+          },
+          "SPD": {
+            "totalPercentage": 78,
+            "count": 3,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "10": 3
+            }
+          },
+          "GRÜNE": {
+            "totalPercentage": 78,
+            "count": 3,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "11": 3
+            }
+          },
+          "Die PARTEI": {
+            "totalPercentage": 72,
+            "count": 3,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "12": 3
+            }
+          },
+          "Tierschutzallianz": {
+            "totalPercentage": 72,
+            "count": 3,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "13": 3
+            }
+          },
+          "DIE LINKE": {
+            "totalPercentage": 63,
+            "count": 3,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "14": 3
+            }
+          },
+          "Tierschutzpartei": {
+            "totalPercentage": 54,
+            "count": 3,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "15": 3
+            }
+          }
+        }
+      }
+    },
+    "currentStart": {
+      "startedAt": "2026-08-24T15:39:04.093Z",
+      "totalValid": 1,
+      "byVariant": {
+        "cocktail": 1
+      },
+      "invalid": {
+        "aborted": 0,
+        "testMode": 0
+      },
+      "byElection": {
+        "sa26": {
+          "questions": {
+            "1": {
+              "title": "Sonntagsöffnung",
+              "JA": 0,
+              "NEUTRAL": 0,
+              "NEIN": 1,
+              "total": 1
+            },
+            "2": {
+              "title": "Verzicht auf digitale Endgeräte",
+              "JA": 1,
+              "NEUTRAL": 0,
+              "NEIN": 0,
+              "total": 1
+            },
+            "3": {
+              "title": "Ausbau der Windkraft",
+              "JA": 0,
+              "NEUTRAL": 0,
+              "NEIN": 1,
+              "total": 1
+            },
+            "4": {
+              "title": "Ansiedlung von Rüstungsunternehmen",
+              "JA": 0,
+              "NEUTRAL": 1,
+              "NEIN": 0,
+              "total": 1
+            },
+            "5": {
+              "title": "Tempo 30 innerorts",
+              "JA": 0,
+              "NEUTRAL": 0,
+              "NEIN": 1,
+              "total": 1
+            },
+            "6": {
+              "title": "Inhaftierungen vor einer Abschiebung",
+              "JA": 1,
+              "NEUTRAL": 0,
+              "NEIN": 0,
+              "total": 1
+            },
+            "7": {
+              "title": "Krankenhäuser in öffentlicher Trägerschaft",
+              "JA": 1,
+              "NEUTRAL": 0,
+              "NEIN": 0,
+              "total": 1
+            },
+            "8": {
+              "title": "Kosten für Betreuung",
+              "JA": 0,
+              "NEUTRAL": 0,
+              "NEIN": 1,
+              "total": 1
+            },
+            "9": {
+              "title": "Verbotsverfahren gegen extremistische Parteien",
+              "JA": 0,
+              "NEUTRAL": 0,
+              "NEIN": 1,
+              "total": 1
+            },
+            "10": {
+              "title": "Weniger Auflagen bei Nutztierhaltung",
+              "JA": 1,
+              "NEUTRAL": 0,
+              "NEIN": 0,
+              "total": 1
+            },
+            "11": {
+              "title": "Gemeinsame Schulform",
+              "JA": 0,
+              "NEUTRAL": 0,
+              "NEIN": 1,
+              "total": 1
+            },
+            "12": {
+              "title": "Gasimporte aus Russland",
+              "JA": 1,
+              "NEUTRAL": 0,
+              "NEIN": 0,
+              "total": 1
+            },
+            "13": {
+              "title": "Landeseigene Wohnungsbaugesellschaft",
+              "JA": 0,
+              "NEUTRAL": 0,
+              "NEIN": 1,
+              "total": 1
+            },
+            "14": {
+              "title": "Fünf-Prozent-Hürde",
+              "JA": 1,
+              "NEUTRAL": 0,
+              "NEIN": 0,
+              "total": 1
+            },
+            "15": {
+              "title": "Verlängerung der Grundschulzeit",
+              "JA": 0,
+              "NEUTRAL": 0,
+              "NEIN": 1,
+              "total": 1
+            },
+            "16": {
+              "title": "Femizide in der Kriminalstatistik",
+              "JA": 0,
+              "NEUTRAL": 0,
+              "NEIN": 1,
+              "total": 1
+            },
+            "17": {
+              "title": "Maßnahmen zur Erreichung der Klimaneutralität",
+              "JA": 0,
+              "NEUTRAL": 0,
+              "NEIN": 1,
+              "total": 1
+            },
+            "18": {
+              "title": "Gemeinnützige Arbeit in der Grundsicherheit",
+              "JA": 1,
+              "NEUTRAL": 0,
+              "NEIN": 0,
+              "total": 1
+            },
+            "19": {
+              "title": "Verbot von Schreibweisen mit Sonderzeichen",
+              "JA": 1,
+              "NEUTRAL": 0,
+              "NEIN": 0,
+              "total": 1
+            },
+            "20": {
+              "title": "Deutschland-Ticket für Schülerinnen und Schüler",
+              "JA": 1,
+              "NEUTRAL": 0,
+              "NEIN": 0,
+              "total": 1
+            },
+            "21": {
+              "title": "Software zur Strafverfolgung",
+              "JA": 1,
+              "NEUTRAL": 0,
+              "NEIN": 0,
+              "total": 1
+            },
+            "22": {
+              "title": "Vermögenssteuer",
+              "JA": 0,
+              "NEUTRAL": 0,
+              "NEIN": 1,
+              "total": 1
+            },
+            "23": {
+              "title": "Einrichtung von Drogenkonsumräumen",
+              "JA": 0,
+              "NEUTRAL": 0,
+              "NEIN": 1,
+              "total": 1
+            },
+            "24": {
+              "title": "Traditionelles Familienbild",
+              "JA": 1,
+              "NEUTRAL": 0,
+              "NEIN": 0,
+              "total": 1
+            },
+            "25": {
+              "title": "Streichung der Schuldenbremse",
+              "JA": 0,
+              "NEUTRAL": 0,
+              "NEIN": 1,
+              "total": 1
+            },
+            "26": {
+              "title": "Projekte gegen Rechtsextremismus",
+              "JA": 0,
+              "NEUTRAL": 0,
+              "NEIN": 1,
+              "total": 1
+            },
+            "27": {
+              "title": "Planung neuer Autobahnen",
+              "JA": 0,
+              "NEUTRAL": 0,
+              "NEIN": 1,
+              "total": 1
+            },
+            "28": {
+              "title": "Empfehlung der Grundschule",
+              "JA": 1,
+              "NEUTRAL": 0,
+              "NEIN": 0,
+              "total": 1
+            },
+            "29": {
+              "title": "Bezahlkarte für Asylbewerberinnen und Asylbewerber",
+              "JA": 1,
+              "NEUTRAL": 0,
+              "NEIN": 0,
+              "total": 1
+            },
+            "30": {
+              "title": "Forschung für militärische Zwecke",
+              "JA": 1,
+              "NEUTRAL": 0,
+              "NEIN": 0,
+              "total": 1
+            },
+            "31": {
+              "title": "Ausbildungsfonds",
+              "JA": 0,
+              "NEUTRAL": 0,
+              "NEIN": 1,
+              "total": 1
+            },
+            "32": {
+              "title": "Demokratiebildung im Unterricht",
+              "JA": 0,
+              "NEUTRAL": 0,
+              "NEIN": 1,
+              "total": 1
+            },
+            "33": {
+              "title": "Truppenübungsplatz in der Colbitz-Letzlinger Heide",
+              "JA": 1,
+              "NEUTRAL": 0,
+              "NEIN": 0,
+              "total": 1
+            },
+            "34": {
+              "title": "Wohneigentum",
+              "JA": 1,
+              "NEUTRAL": 0,
+              "NEIN": 0,
+              "total": 1
+            },
+            "35": {
+              "title": "Masern-Impfpflicht",
+              "JA": 0,
+              "NEUTRAL": 0,
+              "NEIN": 1,
+              "total": 1
+            },
+            "36": {
+              "title": "Fachkräfte aus dem Ausland",
+              "JA": 0,
+              "NEUTRAL": 0,
+              "NEIN": 1,
+              "total": 1
+            },
+            "37": {
+              "title": "Rückgängigmachung des Kohleausstiegs",
+              "JA": 1,
+              "NEUTRAL": 0,
+              "NEIN": 0,
+              "total": 1
+            },
+            "38": {
+              "title": "Wählen ab 16",
+              "JA": 1,
+              "NEUTRAL": 0,
+              "NEIN": 0,
+              "total": 1
+            }
+          },
+          "parties": {
+            "AfD": {
+              "totalPercentage": 100,
+              "count": 1,
+              "firstPlace": 1,
+              "secondPlace": 0,
+              "positions": {
+                "1": 1
+              }
+            },
+            "dieBasis": {
+              "totalPercentage": 58,
+              "count": 1,
+              "firstPlace": 0,
+              "secondPlace": 1,
+              "positions": {
+                "2": 1
+              }
+            },
+            "FDP": {
+              "totalPercentage": 50,
+              "count": 1,
+              "firstPlace": 0,
+              "secondPlace": 0,
+              "positions": {
+                "3": 1
+              }
+            },
+            "CDU": {
+              "totalPercentage": 47,
+              "count": 1,
+              "firstPlace": 0,
+              "secondPlace": 0,
+              "positions": {
+                "4": 1
+              }
+            },
+            "FREIE WÄHLER": {
+              "totalPercentage": 47,
+              "count": 1,
+              "firstPlace": 0,
+              "secondPlace": 0,
+              "positions": {
+                "5": 1
+              }
+            },
+            "BSW": {
+              "totalPercentage": 47,
+              "count": 1,
+              "firstPlace": 0,
+              "secondPlace": 0,
+              "positions": {
+                "6": 1
+              }
+            },
+            "Gartenpartei": {
+              "totalPercentage": 42,
+              "count": 1,
+              "firstPlace": 0,
+              "secondPlace": 0,
+              "positions": {
+                "7": 1
+              }
+            },
+            "PDF": {
+              "totalPercentage": 39,
+              "count": 1,
+              "firstPlace": 0,
+              "secondPlace": 0,
+              "positions": {
+                "8": 1
+              }
+            },
+            "Volt": {
+              "totalPercentage": 29,
+              "count": 1,
+              "firstPlace": 0,
+              "secondPlace": 0,
+              "positions": {
+                "9": 1
+              }
+            },
+            "SPD": {
+              "totalPercentage": 26,
+              "count": 1,
+              "firstPlace": 0,
+              "secondPlace": 0,
+              "positions": {
+                "10": 1
+              }
+            },
+            "GRÜNE": {
+              "totalPercentage": 26,
+              "count": 1,
+              "firstPlace": 0,
+              "secondPlace": 0,
+              "positions": {
+                "11": 1
+              }
+            },
+            "Die PARTEI": {
+              "totalPercentage": 24,
+              "count": 1,
+              "firstPlace": 0,
+              "secondPlace": 0,
+              "positions": {
+                "12": 1
+              }
+            },
+            "Tierschutzallianz": {
+              "totalPercentage": 24,
+              "count": 1,
+              "firstPlace": 0,
+              "secondPlace": 0,
+              "positions": {
+                "13": 1
+              }
+            },
+            "DIE LINKE": {
+              "totalPercentage": 21,
+              "count": 1,
+              "firstPlace": 0,
+              "secondPlace": 0,
+              "positions": {
+                "14": 1
+              }
+            },
+            "Tierschutzpartei": {
+              "totalPercentage": 18,
+              "count": 1,
+              "firstPlace": 0,
+              "secondPlace": 0,
+              "positions": {
+                "15": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

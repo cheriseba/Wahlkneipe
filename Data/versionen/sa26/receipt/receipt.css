@@ -1,0 +1,481 @@
+/* Gestaltung des Bons */
+
+:root {
+  --receipt-font-size: 12px;
+  --receipt-line-height: 1;
+  --receipt-font-weight: 900;
+  --receipt-text-align: left;
+}
+
+.receipt {
+  display: none;
+}
+
+/* Bewusst außerhalb von @media print: sorgt dafür, dass die Höhenmessung vor dem
+   Drucken mit derselben Breite/Schrift umbricht wie der spätere 80mm-Ausdruck. */
+.receipt {
+  width: 80mm;
+  box-sizing: border-box;
+  padding: 0 6mm;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: var(--receipt-font-size);
+  font-weight: var(--receipt-font-weight);
+  line-height: var(--receipt-line-height);
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.receipt-shot-icon {
+  width: 12mm;
+  height: auto;
+}
+
+@media print {
+  @page {
+    margin: 0;
+    size: 80mm auto;
+  }
+
+  body {
+    display: block !important;
+    width: 80mm;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+    align-items: initial !important;
+    justify-content: initial !important;
+    background: #fff !important;
+    color: #000 !important;
+    font-family: Arial, Helvetica, sans-serif;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .container,
+  #results-container,
+  .receipt {
+    display: block !important;
+    position: static !important;
+    width: 100%;
+    height: auto !important;
+    min-height: 0 !important;
+    max-width: none;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-sizing: border-box;
+    font-size: var(--receipt-font-size);
+    font-weight: var(--receipt-font-weight);
+  }
+
+  #results-container.evaluation {
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+
+  #results-container.evaluation #results {
+    display: none !important;
+  }
+
+  #printing-overlay,
+  #start-screen,
+  #interrupt-overlay,
+  #info-overlay,
+  #btnJa,
+  #btnNeutral,
+  #btnNein,
+  #back-button,
+  #header,
+  #progress,
+  .quiz-edition,
+  .progress-area,
+  #results,
+  .question-box,
+  .button-container,
+    #question-number,
+    #menu-button {
+    display: none !important;
+  }
+
+  .receipt {
+    white-space: pre-wrap;
+    text-align: var(--receipt-text-align);
+    padding: 0 6mm !important;
+    box-sizing: border-box;
+    color: #000 !important;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 900;
+    overflow: hidden;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    hyphens: auto;
+    line-height: var(--receipt-line-height);
+  }
+
+  .receipt h2,
+  .receipt h3,
+  .receipt p,
+  .receipt div,
+  .receipt pre {
+    margin: 0 !important;
+    padding: 0 !important;
+    line-height: var(--receipt-line-height) !important;
+  }
+
+  .receipt pre,
+  .receipt #recipe-content {
+    white-space: pre-wrap !important;
+    max-width: 100% !important;
+    color: #000 !important;
+    font-family: "Courier New", Courier, monospace;
+    font-weight: 900;
+  }
+
+  .receipt-marked-questions {
+    margin-top: 0 !important;
+    font-size: 8px !important;
+    line-height: 1.05 !important;
+    font-weight: 700 !important;
+  }
+
+  .receipt-graphic-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 0;
+    margin-bottom: 0 !important;
+    border: 1px dashed #000;
+    font-size: 10px;
+    font-weight: normal;
+  }
+
+  .receipt-brand {
+    width: 100% !important;
+    margin-bottom: 0 !important;
+    color: #000;
+    font-family: "Bradley Hand ITC", cursive;
+    font-size: 60px !important;
+    font-weight: normal !important;
+    letter-spacing: 0.04em;
+    line-height: 1 !important;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  .receipt h2 {
+    margin-top: 0 !important;
+    font-family: "Bradley Hand ITC", cursive;
+    font-size: 30px !important;
+    font-weight: normal !important;
+    text-align: center;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  .receipt-heading-row {
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .receipt-heading-row #receipt-heading {
+    flex: 0 0 75%;
+    box-sizing: border-box;
+    text-align: left;
+  }
+
+  .receipt h3 {
+    margin-top: 0 !important;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px !important;
+    font-weight: 900 !important;
+    text-align: left;
+  }
+
+  .receipt #recipe-content {
+    margin-top: 0 !important;
+    font-size: 11px !important;
+    text-align: left;
+  }
+
+  .receipt-shot-block {
+    text-align: center;
+  }
+
+  .receipt-shot-heading {
+    margin-top: 6px !important;
+    font-family: "Bradley Hand ITC", cursive;
+    font-size: 20px !important;
+    font-weight: normal !important;
+    text-align: center;
+  }
+
+  .receipt-shot-subheading {
+    margin-top: 0 !important;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px !important;
+    font-weight: 900 !important;
+    text-align: center;
+  }
+
+  .receipt-shot-line {
+    font-size: 11px !important;
+    text-align: center;
+  }
+
+  .receipt-shot-icon {
+    display: block;
+    width: 12mm !important;
+    height: auto !important;
+    margin: 4mm auto 0 auto !important;
+  }
+
+  .receipt-logo {
+    display: block;
+    flex: 0 0 25%;
+    width: 23mm !important;
+    height: 23mm !important;
+    margin: 0 0 0 auto !important;
+    transform: translateX(-2mm);
+    object-fit: contain;
+  }
+
+  .receipt-cut-marker {
+    display: block;
+    width: 2mm;
+    height: 2mm;
+    margin: 4mm 0 0 auto !important;
+    border-radius: 50%;
+    background-color: transparent;
+    border-color: transparent;
+  }
+
+  .receipt-ingredients {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: auto;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 11px !important;    
+    font-weight: 900;
+    line-height: 1.5 !important;
+  }
+
+  .receipt .receipt-recipe.receipt-cocktail .receipt-ingredients {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .receipt-ingredients td {
+    padding: 0 !important;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  .receipt-ingredient-amount {
+    width: auto;
+    text-align: right;
+    padding-right: 1mm !important;
+    white-space: nowrap;
+  }
+
+  .receipt-ingredient-unit {
+    width: auto;
+    text-align: left;
+    padding-right: 1mm !important;
+    white-space: nowrap;
+  }
+
+  .receipt-ingredient-name {
+    width: auto;
+    max-width: none;
+    text-align: left;
+  }
+
+  .receipt-recipe {
+    margin-top: 0 !important;
+    background-image:
+      radial-gradient(circle, #000 1.15px, transparent 1.3px),
+      radial-gradient(circle, #000 1.15px, transparent 1.3px),
+      radial-gradient(circle, #000 1.15px, transparent 1.3px),
+      radial-gradient(circle, #000 1.15px, transparent 1.3px);
+    background-position: top left, bottom left, top left, top right;
+    background-size: 6px 2px, 6px 2px, 2px 6px, 2px 6px;
+    background-repeat: repeat-x, repeat-x, repeat-y, repeat-y;
+    box-sizing: border-box;
+    text-align: left;
+  }
+
+  .receipt .receipt-recipe {
+    margin-top: 0 !important;
+    padding: 0 6mm 0 !important;
+  }
+
+  .receipt .cocktail-measure-hint {
+    display: block !important;
+    width: 100% !important;
+    margin: 1mm 0 0 !important;
+    padding: 0 !important;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10px !important;
+    font-weight: 900 !important;
+    line-height: 1 !important;
+    text-align: center !important;
+  }
+
+  .receipt-automat {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 !important;
+    padding: 0 !important;
+    object-fit: contain;
+  }
+
+  .receipt .receipt-recipe:not(.receipt-no-frame)::after {
+    content: "";
+    display: block;
+    height: 0;
+  }
+
+  .receipt .receipt-recipe.receipt-cocktail {
+    padding-bottom: 0 !important;
+  }
+
+  .receipt-taste-profile {
+    width: 100%;
+    margin: 2mm 0 0;
+    padding: 0 !important;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 10px !important;
+    font-weight: 700;
+    line-height: 1 !important;
+    text-align: center !important;
+  }
+
+  .receipt-taste-profile h3 {
+    margin-bottom: 1.5mm !important;
+    text-align: center !important;
+  }
+
+  .receipt-taste-profile #cocktail-profile-content {
+    display: block;
+    width: fit-content;
+    margin: 0 auto !important;
+    text-align: left !important;
+  }
+
+  .cocktail-profile-row {
+    display: grid;
+    grid-template-columns: 18mm 16mm;
+    align-items: center;
+    min-height: 2.2mm;
+    margin: 0 0 0.7mm !important;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 10px !important;
+    font-weight: 900 !important;
+    line-height: 1 !important;
+  }
+
+  .cocktail-profile-tiles {
+    display: grid;
+    grid-template-columns: repeat(10, 1.6mm);
+    width: 16mm;
+    height: 1.8mm;
+  }
+
+  .cocktail-profile-tile {
+    display: block;
+    width: 1.6mm;
+    height: 1.8mm;
+    box-sizing: border-box;
+    border: 0.3px solid #000;
+  }
+
+  .cocktail-profile-tile + .cocktail-profile-tile {
+    border-left: 0;
+  }
+
+  .cocktail-profile-tile.is-active {
+    background: #000;
+  }
+
+  .receipt-taste-profile-legend,
+  .receipt-taste-profile pre {
+    margin: 0 !important;
+    padding: 0 !important;
+    font-family: "Courier New", Courier, monospace !important;
+    font-size: 10px !important;
+    font-weight: 900 !important;
+    line-height: 1.25 !important;
+    white-space: pre !important;
+    text-align: left !important;
+  }
+
+  .profile-tile-row {
+    display: grid;
+    grid-template-columns: 18mm 16mm 1fr;
+    align-items: center;
+    width: 100%;
+    min-height: 2.2mm;
+    margin: 0 0 0.7mm !important;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 8px !important;
+    font-weight: 900 !important;
+    line-height: 1 !important;
+  }
+
+  .profile-tiles {
+    display: grid;
+    grid-template-columns: repeat(10, 1.6mm);
+    width: 16mm;
+    height: 1.8mm;
+  }
+
+  .profile-tile {
+    display: block;
+    width: 1.6mm;
+    height: 1.8mm;
+    box-sizing: border-box;
+    border: 0.3px solid #000;
+  }
+
+  .profile-tile + .profile-tile {
+    border-left: 0;
+  }
+
+  .profile-tile.is-active {
+    background: #000;
+  }
+
+  .profile-tile-label-right {
+    padding-left: 1mm;
+  }
+
+  .receipt-recipe.receipt-no-frame {
+    margin-top: 0 !important;
+    padding: 0 !important;
+    background-image: none;
+  }
+
+  .receipt .receipt-recipe.receipt-no-frame {
+    margin-top: 0 !important;
+  }
+
+  .receipt-recipe.receipt-no-frame h3 {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    font-size: 13px !important;
+    font-weight: 900 !important;
+    text-align: left;
+  }
+
+  .receipt-recipe.receipt-no-frame #recipe-content {
+    font-size: 14px !important;
+    line-height: 1.25 !important;
+  }
+
+}

@@ -1,0 +1,189 @@
+{
+  "defaultElectionId": "sa26",
+  "defaultVariantId": "cocktail",
+  "elections": [
+    {
+      "id": "sa26",
+      "name": "Sachsen-Anhalt 2026",
+      "dataPath": "Data/Wahlen/SA26/",
+      "variants": ["cocktail", "cocktail-with-shots", "wine", "ice", "nonalcoholic", "active-edition-selection"]
+    },
+    {
+      "id": "hh25",
+      "name": "Hamburg 2025",
+      "dataPath": "Data/Wahlen/HH_25/",
+      "variants": ["cocktail", "cocktail-with-shots", "wine", "ice", "nonalcoholic", "active-edition-selection"]
+    }
+  ],
+  "variants": {
+    "active-edition-selection": {
+      "id": "active-edition-selection",
+      "title": "Aktive Editionsauswahl",
+      "status": "Edition am Start wählen",
+      "available": true,
+      "selectionTargets": [
+        { "variantId": "cocktail", "title": "Cocktailrezept" },
+        { "variantId": "nonalcoholic", "title": "Mocktailrezept" },
+        { "variantId": "ice", "title": "Eisbecher" },
+        { "variantId": "wine", "title": "Weinprofil" }
+      ],
+      "ui": {
+        "menuTitle": "Wahlkneipe",
+        "menuSubtitle": "Wähle deine Edition",
+        "optionTitle": "Aktive Editionsauswahl",
+        "optionStatus": "Edition am Start wählen",
+        "startPanelTitle": "Wahlkneipe",
+        "startPanelDescription": "Wähle vor dem Start die Edition für deine ausgewählte Wahl."
+      }
+    },
+    "cocktail": {
+      "id": "cocktail",
+      "title": "Cocktails",
+      "status": "Jetzt spielen",
+      "available": true,
+      "questionType": "wahlomat-csv",
+      "evaluationType": "cocktail-generator",
+      "ui": {
+        "menuTitle": "Wahlkneipe",
+        "menuSubtitle": "Wähle deine Edition",
+        "optionTitle": "Cocktails Edition",
+        "optionStatus": "Jetzt spielen",
+        "startPanelTitle": "Wahlkneipe",
+        "startPanelSubtitle": "Wie schmeckt deine Meinung?",
+        "startPanelDescription": "Beantworte die Fragen aus dem Wahl-o-mat zur ausgewählten Wahl und finde heraus, wie deine Meinung schmeckt!"
+      },
+      "questionData": {
+        "thesesFile": "Data/Wahlen/SA26/Thesen.csv",
+        "positionsFile": "Data/Wahlen/SA26/Positionen_Begründungen.csv",
+        "prosConsFile": "Data/Wahlen/SA26/Pros_Cons.csv"
+      },
+      "evaluationData": {
+        "partyFlavorProfile": "Data/Cocktail/Parteien_Geschmacksprofil.csv",
+        "ingredientLibrary": "Data/Cocktail/Zutatenbibliothek.csv"
+      },
+      "receipt": {
+        "templateFile": "Data/versionen/sa26/receipt/receipt-template.html",
+        "cssFile": "Data/versionen/sa26/receipt/receipt.css"
+      }
+    },
+    "cocktail-with-shots": {
+      "id": "cocktail-with-shots",
+      "title": "Cocktails mit Shots",
+      "status": "Jetzt spielen",
+      "available": true,
+      "questionType": "wahlomat-csv",
+      "evaluationType": "cocktail-generator",
+      "ui": {
+        "menuTitle": "Wahlkneipe",
+        "menuSubtitle": "Wähle deine Edition",
+        "optionTitle": "Cocktail Edition +",
+        "optionStatus": "Jetzt spielen",
+        "startPanelTitle": "Wahlkneipe",
+        "startPanelSubtitle": "Wie schmeckt deine Meinung?",
+        "startPanelDescription": "Beantworte die Fragen aus dem Wahl-o-mat zur ausgewählten Wahl und finde heraus, wie deine Meinung schmeckt!"
+      },
+      "evaluationData": {
+        "partyFlavorProfile": "Data/Cocktail/Parteien_Geschmacksprofil.csv",
+        "ingredientLibrary": "Data/Cocktail/Zutatenbibliothek.csv",
+        "shotLibrary": "Data/Shots.csv"
+      },
+      "receipt": {
+        "templateFile": "Data/versionen/sa26/receipt/receipt-template.html",
+        "cssFile": "Data/versionen/sa26/receipt/receipt.css"
+      }
+    },
+    "wine": {
+      "id": "wine",
+      "title": "Wein Edition",
+      "status": "Jetzt spielen",
+      "available": true,
+      "questionType": "wahlomat-csv",
+      "evaluationType": "wine-generator",
+      "ui": {
+        "menuTitle": "Wahlkneipe",
+        "menuSubtitle": "Wähle deine Edition",
+        "optionTitle": "Wein Edition",
+        "optionStatus": "Jetzt spielen",
+        "startPanelTitle": "Wahlkneipe",
+        "startPanelSubtitle": "Welcher Wein passt zu dir?",
+        "startPanelDescription": "Beantworte die Fragen aus dem Wahl-o-mat zur ausgewählten Wahl und finde deinen persönlichen Wein!"
+      },
+      "questionData": {
+        "thesesFile": "Data/Wahlen/SA26/Thesen.csv",
+        "positionsFile": "Data/Wahlen/SA26/Positionen_Begründungen.csv",
+        "prosConsFile": "Data/Wahlen/SA26/Pros_Cons.csv"
+      },
+      "evaluationData": {
+        "partyFlavorProfile": "Data/Wein/WEIN_Parteien.csv",
+        "wineLibrary": "Data/Wein/Weinbibliothek.csv",
+        "wineTranslations": "Data/Wein/WEIN_uebersetzung.csv"
+      },
+      "receipt": {
+        "templateFile": "Data/versionen/sa26/receipt/wine-receipt-template.html",
+        "cssFile": "Data/versionen/sa26/receipt/wine-receipt.css",
+        "evaluationCssFile": "Data/versionen/sa26/receipt/receipt.css"
+      }
+    },
+    "ice": {
+      "id": "ice",
+      "title": "Eis Edition",
+      "status": "Jetzt spielen",
+      "available": true,
+      "questionType": "wahlomat-csv",
+      "evaluationType": "ice-generator",
+      "ui": {
+        "menuTitle": "Wahlkneipe",
+        "menuSubtitle": "Wähle deine Edition",
+        "optionTitle": "Eis Edition",
+        "optionStatus": "Jetzt spielen",
+        "startPanelTitle": "Wahlkneipe",
+        "startPanelSubtitle": "Welches Eis passt zu dir?",
+        "startPanelDescription": "Beantworte die Fragen aus dem Wahl-o-mat zur ausgewählten Wahl und finde deinen persönlichen Eisbecher!"
+      },
+      "questionData": {
+        "thesesFile": "Data/Wahlen/SA26/Thesen.csv",
+        "positionsFile": "Data/Wahlen/SA26/Positionen_Begründungen.csv",
+        "prosConsFile": "Data/Wahlen/SA26/Pros_Cons.csv"
+      },
+      "evaluationData": {
+        "partyFlavorProfile": "Data/Eis/EIS_Parteien.csv",
+        "iceLibrary": "Data/Eis/Eisbibliothek.csv"
+      },
+      "receipt": {
+        "templateFile": "Data/versionen/sa26/receipt/ice-receipt-template.html",
+        "cssFile": "Data/versionen/sa26/receipt/ice-receipt.css",
+        "evaluationCssFile": "Data/versionen/sa26/receipt/receipt.css"
+      }
+    },
+    "nonalcoholic": {
+      "id": "nonalcoholic",
+      "title": "Alkoholfrei Edition",
+      "status": "Jetzt spielen",
+      "available": true,
+      "questionType": "wahlomat-csv",
+      "evaluationType": "cocktail-generator",
+      "ui": {
+        "menuTitle": "Wahlkneipe",
+        "menuSubtitle": "Wähle deine Edition",
+        "optionTitle": "Alkoholfrei Edition",
+        "optionStatus": "Jetzt spielen",
+        "startPanelTitle": "Wahlkneipe",
+        "startPanelSubtitle": "Alkoholfrei-Edition",
+        "startPanelDescription": "Beantworte die Fragen aus dem Wahl-o-mat zur ausgewählten Wahl und finde heraus, wie deine alkoholfreie Meinung schmeckt!"
+      },
+      "questionData": {
+        "thesesFile": "Data/Wahlen/SA26/Thesen.csv",
+        "positionsFile": "Data/Wahlen/SA26/Positionen_Begründungen.csv",
+        "prosConsFile": "Data/Wahlen/SA26/Pros_Cons.csv"
+      },
+      "evaluationData": {
+        "partyFlavorProfile": "Data/Cocktail/Parteien_Geschmacksprofil.csv",
+        "ingredientLibrary": "Data/alkoholfrei/Zutatenbibliothek.csv"
+      },
+      "receipt": {
+        "templateFile": "Data/versionen/sa26/receipt/receipt-template.html",
+        "cssFile": "Data/versionen/sa26/receipt/receipt.css"
+      }
+    }
+  }
+}

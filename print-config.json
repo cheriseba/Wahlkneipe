@@ -1,0 +1,8 @@
+{
+  "printerName": "EPSON TM-T20III Receipt",
+  "paperWidthMm": 80,
+  "defaultPageHeightMicrons": 100000,
+  "margins": "none",
+  "silent": true,
+  "cutMode": "partial"
+}

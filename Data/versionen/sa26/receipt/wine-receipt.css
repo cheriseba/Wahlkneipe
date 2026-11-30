@@ -1,0 +1,375 @@
+/* Gestaltung des Wein-Bons */
+
+:root {
+  --receipt-font-size: 9px;
+  --receipt-line-height: 1;
+  --receipt-font-weight: 900;
+  --receipt-text-align: left;
+}
+
+.receipt {
+  display: none;
+}
+
+@media print {
+  @page {
+    margin: 0;
+    size: 80mm auto;
+  }
+
+  body {
+    display: block !important;
+    width: 80mm;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+    align-items: initial !important;
+    justify-content: initial !important;
+    background: #fff !important;
+    color: #000 !important;
+    font-family: Arial, Helvetica, sans-serif;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .container,
+  #results-container,
+  .receipt {
+    display: block !important;
+    position: static !important;
+    width: 100%;
+    height: auto !important;
+    min-height: 0 !important;
+    max-width: none;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-sizing: border-box;
+    font-size: var(--receipt-font-size);
+    font-weight: var(--receipt-font-weight);
+  }
+
+  #results-container.evaluation {
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+
+  #results-container.evaluation #results {
+    display: none !important;
+  }
+
+  #printing-overlay,
+  #start-screen,
+  #interrupt-overlay,
+  #info-overlay,
+  #btnJa,
+  #btnNeutral,
+  #btnNein,
+  #back-button,
+  #header,
+  #progress,
+  .quiz-edition,
+  .progress-area,
+  #results,
+  .question-box,
+  .button-container,
+  #question-number,
+  #menu-button {
+    display: none !important;
+  }
+
+  .receipt {
+    white-space: pre-wrap;
+    text-align: var(--receipt-text-align);
+    padding: 0 6mm !important;
+    box-sizing: border-box;
+    color: #000 !important;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 900;
+    overflow: hidden;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    hyphens: auto;
+    line-height: var(--receipt-line-height);
+  }
+
+  /* KORREKTUR: Schließt .receipt-recipe aus, damit Rahmen und Hintergrund erhalten bleiben */
+  .receipt h2,
+  .receipt h3,
+  .receipt p,
+  .receipt div:not(.receipt-heading-row):not(.wine-summary-row):not(.wine-recommendation):not(.receipt-recipe),
+  .receipt table,
+  .receipt tbody,
+  .receipt tr,
+  .receipt td {
+    display: block !important;
+    position: static !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    background: transparent !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    text-align: var(--receipt-text-align);
+    overflow: visible;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  .receipt-brand {
+    width: 100% !important;
+    margin-bottom: 0 !important;
+    color: #000;
+    font-family: "Bradley Hand ITC", cursive;
+    font-size: 60px !important;
+    font-weight: normal !important;
+    letter-spacing: 0.04em;
+    line-height: 1 !important;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  .receipt-graphic-placeholder {
+    text-align: center;
+    margin-bottom: 4mm;
+    font-size: 10px;
+  }
+
+  .receipt h2 {
+    margin-top: 0 !important;
+    font-family: "Bradley Hand ITC", cursive;
+    font-size: 30px !important;
+    font-weight: normal !important;
+    text-align: center;
+    margin-bottom: 0 !important;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    line-height: 1 !important;
+  }
+
+  .receipt-heading-row {
+    display: flex !important;
+    align-items: flex-start !important;
+    width: 100% !important;
+  }
+
+  .receipt-heading-row #receipt-heading {
+    display: block !important;
+    flex: 0 0 75% !important;
+    width: 75% !important;
+    box-sizing: border-box;
+    text-align: left;
+  }
+
+  .receipt-logo {
+    display: block !important;
+    flex: 0 0 25% !important;
+    width: 23mm !important;
+    height: 23mm !important;
+    margin: 0 0 0 auto !important;
+    transform: translateX(-2mm);
+    object-fit: contain;
+  }
+
+  .receipt h3 {
+    font-size: 12px;
+    font-weight: 900;
+    margin-top: 1mm;
+    margin-bottom: 1mm;
+  }
+
+  .receipt-recipe {
+    margin-top: 0;
+    background-image:
+      radial-gradient(circle, #000 1.15px, transparent 1.3px),
+      radial-gradient(circle, #000 1.15px, transparent 1.3px),
+      radial-gradient(circle, #000 1.15px, transparent 1.3px),
+      radial-gradient(circle, #000 1.15px, transparent 1.3px);
+    background-position: top left, bottom left, top left, top right;
+    background-size: 6px 2px, 6px 2px, 2px 6px, 2px 6px;
+    background-repeat: repeat-x, repeat-x, repeat-y, repeat-y;
+    box-sizing: border-box;
+    text-align: left;
+  }
+
+  .receipt .receipt-recipe {
+    margin-top: 0 !important;
+    padding: 0 6mm 0 !important;
+    border: 1px dotted #000 !important;
+    border-radius: 0 !important;
+    background-image:
+      radial-gradient(circle, #000 1.15px, transparent 1.3px),
+      radial-gradient(circle, #000 1.15px, transparent 1.3px),
+      radial-gradient(circle, #000 1.15px, transparent 1.3px),
+      radial-gradient(circle, #000 1.15px, transparent 1.3px) !important;
+    background-position: top left, bottom left, top left, top right !important;
+    background-size: 6px 2px, 6px 2px, 2px 6px, 2px 6px !important;
+    background-repeat: repeat-x, repeat-x, repeat-y, repeat-y !important;
+  }
+
+  .receipt.abort-receipt {
+    overflow: visible !important;
+  }
+
+  .receipt.abort-receipt .receipt-recipe {
+    padding: 4mm 6mm 2mm !important;
+  }
+
+  .receipt.abort-receipt .receipt-recipe pre {
+    display: block !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: #000 !important;
+    font-family: "Courier New", Courier, monospace !important;
+    font-size: 9px !important;
+    font-weight: 900 !important;
+    line-height: 1.2 !important;
+    white-space: pre-wrap !important;
+    overflow: visible !important;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  #wine-profile-content {
+    margin-bottom: 1mm;
+    font-size: 10px;
+    line-height: 1 !important;
+    white-space: normal;
+  }
+
+  #wine-profile-content .wine-profile,
+  #wine-profile-content .wine-dimension {
+    margin: 0 !important;
+    display: block;
+    line-height: 1 !important;
+    white-space: normal;
+  }
+
+  #wine-profile-content .wine-profile-bars {
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    font-family: "Courier New", Courier, monospace !important;
+    font-size: 10px !important;
+    font-weight: 900 !important;
+    line-height: 1.35 !important;
+    overflow: visible !important;
+    margin-bottom: 4mm !important;
+  }
+
+  #wine-profile-content .profile-tile-row {
+    display: grid !important;
+    grid-template-columns: 18mm 16mm 1fr;
+    align-items: center;
+    width: 100%;
+    min-height: 2.2mm;
+    margin: 0 0 0.7mm !important;
+    font-family: "Courier New", Courier, monospace !important;
+    font-size: 10px !important;
+    font-weight: 900 !important;
+    line-height: 1 !important;
+  }
+
+  #wine-profile-content .profile-tiles {
+    display: grid !important;
+    grid-template-columns: repeat(10, 1.6mm);
+    width: 16mm;
+    height: 1.8mm;
+  }
+
+  #wine-profile-content .profile-tile {
+    display: block !important;
+    width: 1.6mm;
+    height: 1.8mm;
+    box-sizing: border-box;
+    border: 0.3px solid #000;
+  }
+
+  #wine-profile-content .profile-tile + .profile-tile {
+    border-left: 0;
+  }
+
+  #wine-profile-content .profile-tile.is-active {
+    background: #000;
+  }
+
+  #wine-profile-content .profile-tile-label-right {
+    padding-left: 1mm;
+  }
+
+  #wine-profile-content .wine-summary-row {
+    display: grid !important;
+    grid-template-columns: 20mm 1fr !important;
+    align-items: baseline !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    font-family: "Courier New", Courier, monospace !important;
+    font-size: 10px !important;
+    line-height: 1.2 !important;
+    white-space: normal !important;
+  }
+
+  #wine-profile-content .wine-summary {
+    margin-top: 1mm !important;
+    margin-bottom: 0 !important;
+  }
+
+  #wine-profile-content .wine-summary-row {
+    column-gap: 1mm;
+  }
+
+  #wine-profile-content .wine-label {
+    font-weight: 900;
+  }
+
+  #wine-profile-content .wine-bar,
+  #wine-profile-content .wine-percent,
+  #wine-profile-content .wine-term {
+    font-size: 8px;
+  }
+
+  #wine-recommendations-content {
+    margin-top: 1mm;
+    font-size: 10px;
+    line-height: 1.2 !important;
+    white-space: normal;
+  }
+
+  #wine-recommendations-content .wine-recommendation {
+    counter-increment: wine-recommendation;
+    display: grid !important;
+    grid-template-columns: 7mm 1fr !important;
+    column-gap: 1mm !important;
+    margin: 0 0 1.5mm !important;
+    padding: 0 !important;
+    line-height: 1.5 !important;
+    white-space: normal !important;
+  }
+
+  #wine-recommendations-content {
+    counter-reset: wine-recommendation;
+  }
+
+  #wine-recommendations-content .wine-recommendation::before {
+    content: counter(wine-recommendation) ". ";
+  }
+
+  #wine-recommendations-content .wine-name {
+    font-weight: 600;
+  }
+
+  #wine-recommendations-content .wine-type {
+    font-size: 10px;
+  }
+}

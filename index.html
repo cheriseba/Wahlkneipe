@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wahl-o-mat</title>
+    <link rel="stylesheet" href="style.css">
+    <link id="receipt-theme-link" rel="stylesheet" href="Data/versionen/sa26/receipt/receipt.css">
+</head>
+<body>
+    <div id="printing-overlay" aria-live="polite" role="status">
+        <div class="printing-overlay-content">
+            <div id="printing-phase" class="printing-line-1">Politisches Profil wird destilliert</div>
+        </div>
+    </div>
+
+    <div id="shutdown-confirm-overlay" aria-live="assertive" role="dialog" aria-modal="true">
+        <div class="shutdown-confirm-overlay-content">
+            <div class="shutdown-confirm-line-1">Computer herunterfahren?</div>
+            <div class="shutdown-confirm-hint">Info-Taste: Ja, herunterfahren &nbsp;|&nbsp; Zurück-Taste: Nein, weitermachen</div>
+        </div>
+    </div>
+
+    <div id="interrupt-overlay" aria-live="assertive" role="dialog" aria-modal="true">
+        <div class="interrupt-overlay-content">
+            <div class="interrupt-line-1">Kein Bock mehr?</div>
+            <div class="interrupt-buttons">
+                <button id="interrupt-red" class="interrupt-btn interrupt-btn-red" type="button"><img class="control-icon" src="Data/Bilder/Icons/enter_nein_Button.svg" alt="Nein">Abbrechen</button>
+                <button id="interrupt-yellow" class="interrupt-btn interrupt-btn-yellow" type="button"><img class="control-icon" src="Data/Bilder/Icons/d_neutral_Button.svg" alt="Neutral">Bon drucken</button>
+                <button id="interrupt-green" class="interrupt-btn interrupt-btn-green" type="button"><img class="control-icon" src="Data/Bilder/Icons/q_ja_Button.svg" alt="Ja">Weitermachen</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="info-overlay" aria-live="polite" role="dialog" aria-modal="true" aria-labelledby="info-heading">
+        <div class="info-overlay-content">
+            <div class="info-overlay-header">
+                <span class="info-symbol info-symbol-large" aria-hidden="true">i</span>
+                <h2 id="info-heading">Weitere Informationen</h2>
+            </div>
+            <div id="info-content"></div>
+            <p class="info-hint">Info-Fenster schließen: Info-Taste loslassen</p>
+        </div>
+    </div>
+
+    <div id="start-screen" aria-label="Startmenue">
+        <div class="edition-menu">
+            <div class="edition-menu-header">
+                <span id="edition-menu-title" class="panel-title">Wahlkneipe</span>
+                <span id="edition-menu-subtitle" class="panel-subtitle">Wähle deine Edition</span>
+            </div>
+            <div id="edition-options" class="edition-options" role="group" aria-label="Edition auswählen">
+            </div>
+            <div class="keyboard-hint">
+                <div class="menu-controls-grid" aria-label="Menüsteuerung">
+                    <div><img class="control-icon" src="Data/Bilder/Icons/q_ja_Button.svg" alt="Ja"></div>
+                    <div><img class="control-icon" src="Data/Bilder/Icons/d_neutral_Button.svg" alt="Neutral"></div>
+                    <div><img class="control-icon" src="Data/Bilder/Icons/enter_nein_Button.svg" alt="Nein"></div>
+                    <div class="menu-control-arrow" aria-hidden="true">&larr;</div>
+                    <div>Bestätigen</div>
+                    <div class="menu-control-arrow" aria-hidden="true">&rarr;</div>
+                </div>
+            </div>
+        </div>
+        <div id="start-wahlomat" class="start-panel start-panel-right normal-start-panel" role="button" tabindex="0" hidden>
+            <span id="start-panel-title" class="panel-title">Wahlkneipe</span>
+            <span id="start-panel-subtitle" class="panel-subtitle">Wie schmeckt deine Meinung?</span>
+            <div class="panel-copy">
+                <span id="start-panel-description" class="panel-description">Beantworte die Fragen aus des Wahl-o-maten zur Landtagswahl in Sachsen-Anhalt und finde heraus wie deine Meinung schmeckt!</span>
+            </div>
+            <div id="active-edition-slider" class="active-edition-slider" hidden aria-label="Edition auswählen">
+                <div id="active-edition-options" class="active-edition-options"></div>
+                <div class="active-edition-navigation" aria-label="Editionen durchschalten">
+                    <img class="control-icon" src="Data/Bilder/Icons/q_ja_Button.svg" alt="Ja">
+                    <span aria-hidden="true">&larr;</span>
+                    <span aria-hidden="true">&rarr;</span>
+                    <img class="control-icon" src="Data/Bilder/Icons/enter_nein_Button.svg" alt="Nein">
+                </div>
+            </div>
+            <span id="start-hint" class="panel-cta start-hint">beliebigen Knopf zum Starten drücken</span>
+        </div>
+        <section id="admin-panel" class="admin-panel" hidden>
+            <button id="admin-back-button" class="admin-back-button" type="button" aria-label="Zurück">⬅</button>
+            <header class="admin-header">
+                <h2>Adminbereich</h2>
+                <p id="admin-subtitle">Passwort eingeben</p>
+            </header>
+
+            <div id="admin-password-view" class="admin-password-view">
+                <p class="admin-help">Passwort mit Tastatur eingeben und mit <img class="control-icon control-icon-inline" src="Data/Bilder/Icons/d_neutral_Button.svg" alt="Neutral"> bestätigen.</p>
+                <div id="admin-password-dots" class="admin-password-dots" aria-label="Passwortstatus">● ● ● ● ● ●</div>
+                <p id="admin-password-feedback" class="admin-password-feedback"></p>
+            </div>
+
+            <div id="admin-tree-view" class="admin-tree-view" hidden>
+                <div id="admin-tree" class="admin-tree" role="tree" aria-label="Adminnavigation"></div>
+                <div id="admin-detail" class="admin-detail" aria-live="polite"></div>
+            </div>
+        </section>
+    </div>
+
+    <div class="container">
+        <header class="quiz-header">
+            <div class="quiz-brand">
+                <h1 id="header">Wahlkneipe</h1>
+                <p id="quiz-edition" class="quiz-edition">Cocktail Edition</p>
+            </div>
+            <button id="menu-button" class="menu-button" type="button" aria-label="Zum Menü zurück (10 Sekunden halten)" hidden>?</button>
+            <div id="question-number" class="question-number"></div>
+        </header>
+
+        <main class="question-box">
+            <div class="question-heading">
+                <h2 id="question-title"></h2>
+            </div>
+            <div class="question-rule">
+                <span id="question-star" class="question-star" aria-label="Frage nicht markiert">☆</span>
+                <button id="question-info" class="question-info info-symbol" type="button" aria-label="Weitere Informationen anzeigen">i</button>
+            </div>
+            <p id="question"></p>
+        </main>
+
+        <div class="progress-area" aria-label="Fragenfortschritt">
+            <div class="progress-track">
+                <div id="progress-fill" class="progress-fill"></div>
+                <div id="progress-markers" class="progress-markers"></div>
+            </div>
+        </div>
+
+        <div class="button-container">
+            <button id="btnJa" class="btn btn-green">Ja</button>
+            <button id="btnNeutral" class="btn btn-yellow">Neutral</button>
+            <button id="btnNein" class="btn btn-red">Nein</button>
+        </div>
+        <button id="back-button" class="back-button" type="button" disabled hidden>Zurück</button>
+
+        <div id="results-container">
+            <div id="results">
+            </div>
+            <div id="cocktail-recipe" class="receipt" aria-live="polite"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

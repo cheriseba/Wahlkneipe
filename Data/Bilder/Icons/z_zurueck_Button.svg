@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_2" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 113.5 113">
+  <!-- Generator: Adobe Illustrator 30.8.0, SVG Export Plug-In . SVG Version: 2.1.4 Build 114)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #e30613;
+        stroke-width: 10px;
+      }
+
+      .st0, .st1, .st2 {
+        stroke-miterlimit: 10;
+      }
+
+      .st0, .st2 {
+        stroke: #1d1d1b;
+      }
+
+      .st1 {
+        stroke: #f6f6f6;
+        stroke-width: 12px;
+      }
+
+      .st1, .st2 {
+        fill: none;
+      }
+
+      .st3 {
+        fill: #1d1d1b;
+      }
+
+      .st2 {
+        stroke-width: 14px;
+      }
+    </style>
+  </defs>
+  <g id="Ebene_1-2">
+    <circle class="st1" cx="56.8" cy="56.1" r="50"/>
+  </g>
+  <g id="Ebene_1-21" data-name="Ebene_1-2">
+    <circle class="st0" cx="56.8" cy="56.1" r="50"/>
+    <line class="st2" x1="84.4" y1="56.1" x2="39.5" y2="56.1"/>
+    <polygon class="st3" points="25.5 56.1 51.3 71 51.3 41.2 25.5 56.1"/>
+  </g>
+</svg>

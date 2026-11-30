@@ -1,0 +1,2180 @@
+{
+  "meta": {
+    "version": 1,
+    "createdAt": "2026-08-23T00:51:46.664Z",
+    "updatedAt": "2026-10-05T12:48:20.619Z",
+    "activeSessionId": "1791184317307-is9sg7uy",
+    "currentStartAt": "2026-10-05T07:11:57.665Z"
+  },
+  "receiptRoll": {
+    "capacity": 800,
+    "count": 367,
+    "resets": 3,
+    "lastResetAt": "2026-08-24T15:45:48.616Z"
+  },
+  "games": {
+    "totalValid": 128,
+    "byVariant": {
+      "wine": 25,
+      "ice": 27,
+      "cocktail": 60,
+      "nonalcoholic": 16
+    },
+    "invalid": {
+      "aborted": 11,
+      "testMode": 0
+    },
+    "byElection": {
+      "mv26": {
+        "questions": {
+          "1": {
+            "title": "Ferienwohnungen",
+            "JA": 63,
+            "NEUTRAL": 24,
+            "NEIN": 38,
+            "total": 125
+          },
+          "2": {
+            "title": "Windkraftanlagen",
+            "JA": 105,
+            "NEUTRAL": 9,
+            "NEIN": 11,
+            "total": 125
+          },
+          "3": {
+            "title": "Militärschiffe",
+            "JA": 32,
+            "NEUTRAL": 32,
+            "NEIN": 61,
+            "total": 125
+          },
+          "4": {
+            "title": "Waldflächen",
+            "JA": 101,
+            "NEUTRAL": 11,
+            "NEIN": 13,
+            "total": 125
+          },
+          "5": {
+            "title": "Handyverbot",
+            "JA": 84,
+            "NEUTRAL": 22,
+            "NEIN": 19,
+            "total": 125
+          },
+          "6": {
+            "title": "Schiene vor Straße",
+            "JA": 101,
+            "NEUTRAL": 15,
+            "NEIN": 9,
+            "total": 125
+          },
+          "7": {
+            "title": "Nord-Stream-Pipelines",
+            "JA": 19,
+            "NEUTRAL": 15,
+            "NEIN": 91,
+            "total": 125
+          },
+          "8": {
+            "title": "Deutschkurse",
+            "JA": 106,
+            "NEUTRAL": 8,
+            "NEIN": 11,
+            "total": 125
+          },
+          "9": {
+            "title": "Rundfunkbeiträge",
+            "JA": 88,
+            "NEUTRAL": 18,
+            "NEIN": 19,
+            "total": 125
+          },
+          "10": {
+            "title": "Nutzung von KI",
+            "JA": 43,
+            "NEUTRAL": 28,
+            "NEIN": 54,
+            "total": 125
+          },
+          "11": {
+            "title": "Geschlechtliche und sexuelle Vielfalt",
+            "JA": 101,
+            "NEUTRAL": 9,
+            "NEIN": 15,
+            "total": 125
+          },
+          "12": {
+            "title": "Landwirtschaftsflächen des Landes",
+            "JA": 66,
+            "NEUTRAL": 44,
+            "NEIN": 15,
+            "total": 125
+          },
+          "13": {
+            "title": "Videoüberwachung",
+            "JA": 27,
+            "NEUTRAL": 34,
+            "NEIN": 64,
+            "total": 125
+          },
+          "14": {
+            "title": "Volksentscheide",
+            "JA": 74,
+            "NEUTRAL": 26,
+            "NEIN": 25,
+            "total": 125
+          },
+          "15": {
+            "title": "Schüler-Ticket",
+            "JA": 103,
+            "NEUTRAL": 11,
+            "NEIN": 11,
+            "total": 125
+          },
+          "16": {
+            "title": "Untersuchungsausschuss",
+            "JA": 53,
+            "NEUTRAL": 39,
+            "NEIN": 33,
+            "total": 125
+          },
+          "17": {
+            "title": "Klimaneutralität",
+            "JA": 93,
+            "NEUTRAL": 19,
+            "NEIN": 13,
+            "total": 125
+          },
+          "18": {
+            "title": "Bundeswehreinrichtungen",
+            "JA": 33,
+            "NEUTRAL": 38,
+            "NEIN": 54,
+            "total": 125
+          },
+          "19": {
+            "title": "Religionsunterricht",
+            "JA": 61,
+            "NEUTRAL": 32,
+            "NEIN": 32,
+            "total": 125
+          },
+          "20": {
+            "title": "Aufträge des Landes",
+            "JA": 83,
+            "NEUTRAL": 30,
+            "NEIN": 12,
+            "total": 125
+          },
+          "21": {
+            "title": "Bezahlkarte für Asylsuchende",
+            "JA": 39,
+            "NEUTRAL": 24,
+            "NEIN": 62,
+            "total": 125
+          },
+          "22": {
+            "title": "Ladestationen für E-Autos",
+            "JA": 95,
+            "NEUTRAL": 18,
+            "NEIN": 12,
+            "total": 125
+          },
+          "23": {
+            "title": "Bodycams",
+            "JA": 94,
+            "NEUTRAL": 16,
+            "NEIN": 15,
+            "total": 125
+          },
+          "24": {
+            "title": "Förderschulen",
+            "JA": 74,
+            "NEUTRAL": 27,
+            "NEIN": 24,
+            "total": 125
+          },
+          "25": {
+            "title": "Ökologische Landwirtschaft",
+            "JA": 103,
+            "NEUTRAL": 10,
+            "NEIN": 12,
+            "total": 125
+          },
+          "26": {
+            "title": "Kürzungen der Grundsicherung",
+            "JA": 39,
+            "NEUTRAL": 24,
+            "NEIN": 62,
+            "total": 125
+          },
+          "27": {
+            "title": "Demokratiebildung",
+            "JA": 109,
+            "NEUTRAL": 8,
+            "NEIN": 8,
+            "total": 125
+          },
+          "28": {
+            "title": "Drug-Checking",
+            "JA": 97,
+            "NEUTRAL": 13,
+            "NEIN": 15,
+            "total": 125
+          },
+          "29": {
+            "title": "Migrantische Vereine",
+            "JA": 80,
+            "NEUTRAL": 25,
+            "NEIN": 20,
+            "total": 125
+          },
+          "30": {
+            "title": "Übergang zum Gymnasium",
+            "JA": 62,
+            "NEUTRAL": 25,
+            "NEIN": 38,
+            "total": 125
+          },
+          "31": {
+            "title": "Sozialer Wohnungsbau",
+            "JA": 104,
+            "NEUTRAL": 11,
+            "NEIN": 10,
+            "total": 125
+          },
+          "32": {
+            "title": "Forschung für militärische Zwecke",
+            "JA": 41,
+            "NEUTRAL": 34,
+            "NEIN": 50,
+            "total": 125
+          },
+          "33": {
+            "title": "Ladenöffnungszeiten an Sonntagen",
+            "JA": 57,
+            "NEUTRAL": 28,
+            "NEIN": 40,
+            "total": 125
+          },
+          "34": {
+            "title": "Archäologisches Landesmuseum",
+            "JA": 54,
+            "NEUTRAL": 63,
+            "NEIN": 8,
+            "total": 125
+          },
+          "35": {
+            "title": "Regenbogenflagge",
+            "JA": 97,
+            "NEUTRAL": 14,
+            "NEIN": 14,
+            "total": 125
+          },
+          "36": {
+            "title": "Wolfsbestand",
+            "JA": 33,
+            "NEUTRAL": 45,
+            "NEIN": 47,
+            "total": 125
+          },
+          "37": {
+            "title": "Bürgschaften für Schiffsbau",
+            "JA": 36,
+            "NEUTRAL": 57,
+            "NEIN": 32,
+            "total": 125
+          },
+          "38": {
+            "title": "Nutzungvon Mooren",
+            "JA": 71,
+            "NEUTRAL": 30,
+            "NEIN": 24,
+            "total": 125
+          }
+        },
+        "parties": {
+          "DIE LINKE": {
+            "totalPercentage": 7314,
+            "count": 125,
+            "firstPlace": 35,
+            "secondPlace": 15,
+            "positions": {
+              "1": 35,
+              "2": 15,
+              "3": 5,
+              "4": 10,
+              "5": 7,
+              "6": 11,
+              "7": 7,
+              "8": 2,
+              "9": 5,
+              "10": 6,
+              "11": 2,
+              "12": 3,
+              "13": 6,
+              "14": 1,
+              "16": 3,
+              "17": 4,
+              "18": 1,
+              "19": 2
+            }
+          },
+          "Piraten": {
+            "totalPercentage": 7678,
+            "count": 125,
+            "firstPlace": 27,
+            "secondPlace": 19,
+            "positions": {
+              "1": 27,
+              "2": 19,
+              "3": 16,
+              "4": 23,
+              "5": 8,
+              "6": 9,
+              "7": 7,
+              "8": 2,
+              "11": 4,
+              "12": 1,
+              "13": 1,
+              "14": 6,
+              "15": 1,
+              "19": 1
+            }
+          },
+          "Volt": {
+            "totalPercentage": 7181,
+            "count": 125,
+            "firstPlace": 3,
+            "secondPlace": 9,
+            "positions": {
+              "1": 3,
+              "2": 9,
+              "3": 13,
+              "4": 17,
+              "5": 17,
+              "6": 16,
+              "7": 11,
+              "8": 13,
+              "9": 8,
+              "10": 3,
+              "11": 1,
+              "13": 1,
+              "14": 4,
+              "15": 1,
+              "16": 2,
+              "17": 4,
+              "18": 2
+            }
+          },
+          "Tierschutzpartei": {
+            "totalPercentage": 7302,
+            "count": 125,
+            "firstPlace": 17,
+            "secondPlace": 22,
+            "positions": {
+              "1": 17,
+              "2": 22,
+              "3": 25,
+              "4": 9,
+              "5": 7,
+              "6": 7,
+              "7": 4,
+              "8": 5,
+              "9": 5,
+              "10": 5,
+              "11": 2,
+              "13": 2,
+              "14": 4,
+              "15": 2,
+              "16": 2,
+              "17": 1,
+              "18": 5,
+              "19": 1
+            }
+          },
+          "Die PARTEI": {
+            "totalPercentage": 6980,
+            "count": 125,
+            "firstPlace": 6,
+            "secondPlace": 13,
+            "positions": {
+              "1": 6,
+              "2": 13,
+              "3": 21,
+              "4": 11,
+              "5": 10,
+              "6": 13,
+              "7": 8,
+              "8": 7,
+              "9": 5,
+              "10": 5,
+              "11": 8,
+              "12": 1,
+              "13": 3,
+              "14": 2,
+              "15": 2,
+              "16": 2,
+              "17": 2,
+              "18": 2,
+              "19": 4
+            }
+          },
+          "ÖDP": {
+            "totalPercentage": 6949,
+            "count": 125,
+            "firstPlace": 8,
+            "secondPlace": 8,
+            "positions": {
+              "1": 8,
+              "2": 8,
+              "3": 6,
+              "4": 10,
+              "5": 11,
+              "6": 15,
+              "7": 21,
+              "8": 16,
+              "9": 12,
+              "10": 2,
+              "11": 3,
+              "12": 3,
+              "13": 2,
+              "14": 1,
+              "16": 2,
+              "17": 5
+            }
+          },
+          "KPD": {
+            "totalPercentage": 6250,
+            "count": 125,
+            "firstPlace": 1,
+            "secondPlace": 2,
+            "positions": {
+              "1": 1,
+              "2": 2,
+              "4": 3,
+              "5": 13,
+              "6": 4,
+              "7": 7,
+              "8": 15,
+              "9": 25,
+              "10": 11,
+              "11": 5,
+              "12": 7,
+              "13": 7,
+              "14": 6,
+              "15": 8,
+              "16": 5,
+              "17": 2,
+              "18": 2,
+              "19": 2
+            }
+          },
+          "GRÜNE": {
+            "totalPercentage": 6893,
+            "count": 125,
+            "firstPlace": 3,
+            "secondPlace": 8,
+            "positions": {
+              "1": 3,
+              "2": 8,
+              "3": 11,
+              "4": 14,
+              "5": 21,
+              "6": 7,
+              "7": 18,
+              "8": 15,
+              "9": 7,
+              "10": 4,
+              "11": 3,
+              "12": 1,
+              "13": 3,
+              "15": 2,
+              "16": 6,
+              "17": 1,
+              "19": 1
+            }
+          },
+          "PDF": {
+            "totalPercentage": 6994,
+            "count": 125,
+            "firstPlace": 6,
+            "secondPlace": 9,
+            "positions": {
+              "1": 6,
+              "2": 9,
+              "3": 9,
+              "4": 6,
+              "5": 6,
+              "6": 17,
+              "7": 18,
+              "8": 17,
+              "9": 12,
+              "10": 7,
+              "11": 4,
+              "12": 5,
+              "13": 2,
+              "14": 1,
+              "16": 1,
+              "18": 1,
+              "19": 4
+            }
+          },
+          "Bündnis C": {
+            "totalPercentage": 6202,
+            "count": 125,
+            "firstPlace": 1,
+            "secondPlace": 6,
+            "positions": {
+              "1": 1,
+              "2": 6,
+              "3": 4,
+              "4": 3,
+              "5": 3,
+              "6": 6,
+              "7": 6,
+              "8": 9,
+              "9": 20,
+              "10": 37,
+              "11": 14,
+              "12": 9,
+              "13": 2,
+              "14": 1,
+              "18": 4
+            }
+          },
+          "FREIE WÄHLER": {
+            "totalPercentage": 5566,
+            "count": 125,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "3": 2,
+              "4": 2,
+              "5": 4,
+              "6": 6,
+              "7": 3,
+              "8": 7,
+              "9": 8,
+              "10": 13,
+              "11": 28,
+              "12": 26,
+              "13": 14,
+              "14": 5,
+              "15": 4,
+              "17": 2,
+              "18": 1
+            }
+          },
+          "BSW": {
+            "totalPercentage": 4943,
+            "count": 125,
+            "firstPlace": 0,
+            "secondPlace": 2,
+            "positions": {
+              "2": 2,
+              "3": 1,
+              "5": 1,
+              "6": 1,
+              "7": 4,
+              "8": 6,
+              "9": 2,
+              "10": 8,
+              "11": 11,
+              "12": 8,
+              "13": 21,
+              "14": 16,
+              "15": 16,
+              "16": 13,
+              "17": 12,
+              "18": 2,
+              "19": 1
+            }
+          },
+          "SPD": {
+            "totalPercentage": 5313,
+            "count": 125,
+            "firstPlace": 5,
+            "secondPlace": 0,
+            "positions": {
+              "1": 5,
+              "3": 2,
+              "4": 1,
+              "5": 3,
+              "6": 1,
+              "7": 4,
+              "8": 2,
+              "9": 6,
+              "10": 14,
+              "11": 22,
+              "12": 28,
+              "13": 19,
+              "14": 4,
+              "15": 9,
+              "16": 1,
+              "17": 1,
+              "18": 2,
+              "19": 1
+            }
+          },
+          "CDU": {
+            "totalPercentage": 4813,
+            "count": 125,
+            "firstPlace": 3,
+            "secondPlace": 1,
+            "positions": {
+              "1": 3,
+              "2": 1,
+              "3": 1,
+              "4": 4,
+              "5": 5,
+              "6": 1,
+              "7": 1,
+              "8": 3,
+              "9": 3,
+              "10": 3,
+              "11": 5,
+              "12": 9,
+              "13": 13,
+              "14": 22,
+              "15": 24,
+              "16": 19,
+              "17": 5,
+              "18": 2,
+              "19": 1
+            }
+          },
+          "FDP": {
+            "totalPercentage": 4602,
+            "count": 125,
+            "firstPlace": 0,
+            "secondPlace": 3,
+            "positions": {
+              "2": 3,
+              "4": 3,
+              "5": 4,
+              "8": 1,
+              "10": 6,
+              "11": 5,
+              "12": 7,
+              "13": 14,
+              "14": 22,
+              "15": 20,
+              "16": 30,
+              "17": 4,
+              "18": 4,
+              "19": 2
+            }
+          },
+          "WLD": {
+            "totalPercentage": 4995,
+            "count": 125,
+            "firstPlace": 2,
+            "secondPlace": 1,
+            "positions": {
+              "1": 2,
+              "2": 1,
+              "3": 1,
+              "4": 3,
+              "5": 1,
+              "6": 4,
+              "7": 1,
+              "8": 1,
+              "9": 5,
+              "10": 1,
+              "11": 7,
+              "12": 15,
+              "13": 12,
+              "14": 21,
+              "15": 28,
+              "16": 20,
+              "17": 1,
+              "19": 1
+            }
+          },
+          "Team Freiheit": {
+            "totalPercentage": 3358,
+            "count": 125,
+            "firstPlace": 2,
+            "secondPlace": 2,
+            "positions": {
+              "1": 2,
+              "2": 2,
+              "3": 3,
+              "7": 3,
+              "8": 4,
+              "9": 1,
+              "12": 1,
+              "14": 1,
+              "15": 2,
+              "16": 5,
+              "17": 21,
+              "18": 29,
+              "19": 51
+            }
+          },
+          "Handwerker Partei": {
+            "totalPercentage": 3822,
+            "count": 125,
+            "firstPlace": 1,
+            "secondPlace": 3,
+            "positions": {
+              "1": 1,
+              "2": 3,
+              "3": 3,
+              "4": 6,
+              "5": 2,
+              "6": 2,
+              "9": 1,
+              "12": 1,
+              "13": 1,
+              "14": 7,
+              "15": 4,
+              "16": 7,
+              "17": 48,
+              "18": 29,
+              "19": 10
+            }
+          },
+          "AfD": {
+            "totalPercentage": 3359,
+            "count": 125,
+            "firstPlace": 5,
+            "secondPlace": 2,
+            "positions": {
+              "1": 5,
+              "2": 2,
+              "3": 2,
+              "5": 2,
+              "6": 5,
+              "7": 2,
+              "11": 1,
+              "13": 2,
+              "14": 1,
+              "15": 2,
+              "16": 7,
+              "17": 12,
+              "18": 39,
+              "19": 43
+            }
+          }
+        }
+      },
+      "hh25": {
+        "questions": {
+          "1": {
+            "title": "Straßenbahn",
+            "JA": 2,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 2
+          },
+          "2": {
+            "title": "Elbvertiefung",
+            "JA": 2,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 2
+          },
+          "3": {
+            "title": "Waffenverbotsgebiete",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 1,
+            "total": 2
+          },
+          "4": {
+            "title": "Öffnungszeiten an Sonntagen",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 1,
+            "total": 2
+          },
+          "5": {
+            "title": "Sozialwohnungen bei Neubauprojekten",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 1,
+            "total": 2
+          },
+          "6": {
+            "title": "Geschlechtliche und sexuelle Vielfalt",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 1,
+            "total": 2
+          },
+          "7": {
+            "title": "Bettelverbot",
+            "JA": 1,
+            "NEUTRAL": 1,
+            "NEIN": 0,
+            "total": 2
+          },
+          "8": {
+            "title": "Autobahn A26-Ost",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 2,
+            "total": 2
+          },
+          "9": {
+            "title": "Gebührenfreie Deutschkurse",
+            "JA": 2,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 2
+          },
+          "10": {
+            "title": "Fernwärme aus Kohle",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 2,
+            "total": 2
+          },
+          "11": {
+            "title": "Abschaffung des Verfassungsschutzes",
+            "JA": 1,
+            "NEUTRAL": 1,
+            "NEIN": 0,
+            "total": 2
+          },
+          "12": {
+            "title": "Einbürgerung",
+            "JA": 2,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 2
+          },
+          "13": {
+            "title": "Krankenhäuser in öffentlicher Hand",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 1,
+            "total": 2
+          },
+          "14": {
+            "title": "Schulwechsel",
+            "JA": 1,
+            "NEUTRAL": 1,
+            "NEIN": 0,
+            "total": 2
+          },
+          "15": {
+            "title": "Blaue Moschee",
+            "JA": 2,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 2
+          },
+          "16": {
+            "title": "Fahrradstraßen",
+            "JA": 2,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 2
+          },
+          "17": {
+            "title": "Leistungskürzungen beim Bürgergeld",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 1,
+            "total": 2
+          },
+          "18": {
+            "title": "Jugendparlamente",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 1,
+            "total": 2
+          },
+          "19": {
+            "title": "Gewerbesteuer",
+            "JA": 0,
+            "NEUTRAL": 1,
+            "NEIN": 1,
+            "total": 2
+          },
+          "20": {
+            "title": "Projekte gegen Antisemitismus",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 1,
+            "total": 2
+          },
+          "21": {
+            "title": "Tempo 30",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 1,
+            "total": 2
+          },
+          "22": {
+            "title": "Sozialwohnungen für Deutsche",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 2,
+            "total": 2
+          },
+          "23": {
+            "title": "Führungspositionen",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 1,
+            "total": 2
+          },
+          "24": {
+            "title": "Forschung für militärische Zwecke",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 2,
+            "total": 2
+          },
+          "25": {
+            "title": "Gemeinsamer Unterricht",
+            "JA": 2,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 2
+          },
+          "26": {
+            "title": "Aufarbeitung der Kolonialgeschichte",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 1,
+            "total": 2
+          },
+          "27": {
+            "title": "Schuldenabbau",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 2,
+            "total": 2
+          },
+          "28": {
+            "title": "Taser für die Polizei",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 2,
+            "total": 2
+          },
+          "29": {
+            "title": "Entgeltfreier ÖPNV",
+            "JA": 2,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 2
+          },
+          "30": {
+            "title": "Sammelunterkünfte",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 1,
+            "total": 2
+          },
+          "31": {
+            "title": "Kostenlose Endgeräte",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 1,
+            "total": 2
+          },
+          "32": {
+            "title": "Vermummungsverbot auf Demonstrationen",
+            "JA": 1,
+            "NEUTRAL": 1,
+            "NEIN": 0,
+            "total": 2
+          },
+          "33": {
+            "title": "Leerstehende Mietwohnungen",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 1,
+            "total": 2
+          },
+          "34": {
+            "title": "Fachkräfte aus dem Ausland",
+            "JA": 2,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 2
+          },
+          "35": {
+            "title": "Drogenkonsumräume",
+            "JA": 2,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 2
+          },
+          "36": {
+            "title": "Untersagen von Schreibweisen",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 2,
+            "total": 2
+          },
+          "37": {
+            "title": "Gesichtserkennung",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 1,
+            "total": 2
+          },
+          "38": {
+            "title": "Landstrom",
+            "JA": 0,
+            "NEUTRAL": 1,
+            "NEIN": 1,
+            "total": 2
+          }
+        },
+        "parties": {
+          "Die Linke": {
+            "totalPercentage": 129,
+            "count": 2,
+            "firstPlace": 2,
+            "secondPlace": 0,
+            "positions": {
+              "1": 2
+            }
+          },
+          "Volt": {
+            "totalPercentage": 110,
+            "count": 2,
+            "firstPlace": 0,
+            "secondPlace": 1,
+            "positions": {
+              "2": 1,
+              "14": 1
+            }
+          },
+          "Tierschutzpartei": {
+            "totalPercentage": 108,
+            "count": 2,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "3": 1,
+              "13": 1
+            }
+          },
+          "GRÜNE": {
+            "totalPercentage": 110,
+            "count": 2,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "4": 1,
+              "8": 1
+            }
+          },
+          "DieWahl - WFG": {
+            "totalPercentage": 113,
+            "count": 2,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "5": 2
+            }
+          },
+          "ÖDP": {
+            "totalPercentage": 105,
+            "count": 2,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "6": 1,
+              "10": 1
+            }
+          },
+          "Die PARTEI": {
+            "totalPercentage": 108,
+            "count": 2,
+            "firstPlace": 0,
+            "secondPlace": 1,
+            "positions": {
+              "2": 1,
+              "7": 1
+            }
+          },
+          "BSW": {
+            "totalPercentage": 81,
+            "count": 2,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "8": 1,
+              "16": 1
+            }
+          },
+          "DAVA-Hamburg": {
+            "totalPercentage": 105,
+            "count": 2,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "3": 1,
+              "9": 1
+            }
+          },
+          "SPD": {
+            "totalPercentage": 85,
+            "count": 2,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "10": 1,
+              "15": 1
+            }
+          },
+          "FDP": {
+            "totalPercentage": 92,
+            "count": 2,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "4": 1,
+              "11": 1
+            }
+          },
+          "FREIE WÄHLER": {
+            "totalPercentage": 76,
+            "count": 2,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "12": 2
+            }
+          },
+          "CDU": {
+            "totalPercentage": 63,
+            "count": 2,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "11": 1,
+              "13": 1
+            }
+          },
+          "AfD": {
+            "totalPercentage": 55,
+            "count": 2,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "9": 1,
+              "14": 1
+            }
+          },
+          "BÜNDNIS DEUTSCHLAND": {
+            "totalPercentage": 58,
+            "count": 2,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "7": 1,
+              "15": 1
+            }
+          },
+          "NPD": {
+            "totalPercentage": 58,
+            "count": 2,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "6": 1,
+              "16": 1
+            }
+          }
+        }
+      },
+      "sa26": {
+        "questions": {
+          "1": {
+            "title": "Straßenbahn",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 1
+          },
+          "2": {
+            "title": "Elbvertiefung",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 1,
+            "total": 1
+          },
+          "3": {
+            "title": "Waffenverbotsgebiete",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 1,
+            "total": 1
+          },
+          "4": {
+            "title": "Öffnungszeiten an Sonntagen",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 1
+          },
+          "5": {
+            "title": "Sozialwohnungen bei Neubauprojekten",
+            "JA": 0,
+            "NEUTRAL": 1,
+            "NEIN": 0,
+            "total": 1
+          },
+          "6": {
+            "title": "Geschlechtliche und sexuelle Vielfalt",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 1
+          },
+          "7": {
+            "title": "Bettelverbot",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 1
+          },
+          "8": {
+            "title": "Autobahn A26-Ost",
+            "JA": 0,
+            "NEUTRAL": 1,
+            "NEIN": 0,
+            "total": 1
+          },
+          "9": {
+            "title": "Gebührenfreie Deutschkurse",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 1
+          },
+          "10": {
+            "title": "Fernwärme aus Kohle",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 1,
+            "total": 1
+          },
+          "11": {
+            "title": "Abschaffung des Verfassungsschutzes",
+            "JA": 0,
+            "NEUTRAL": 1,
+            "NEIN": 0,
+            "total": 1
+          },
+          "12": {
+            "title": "Einbürgerung",
+            "JA": 0,
+            "NEUTRAL": 1,
+            "NEIN": 0,
+            "total": 1
+          },
+          "13": {
+            "title": "Krankenhäuser in öffentlicher Hand",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 1
+          },
+          "14": {
+            "title": "Schulwechsel",
+            "JA": 0,
+            "NEUTRAL": 1,
+            "NEIN": 0,
+            "total": 1
+          },
+          "15": {
+            "title": "Blaue Moschee",
+            "JA": 0,
+            "NEUTRAL": 1,
+            "NEIN": 0,
+            "total": 1
+          },
+          "16": {
+            "title": "Fahrradstraßen",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 1
+          },
+          "17": {
+            "title": "Leistungskürzungen beim Bürgergeld",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 1,
+            "total": 1
+          },
+          "18": {
+            "title": "Jugendparlamente",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 1,
+            "total": 1
+          },
+          "19": {
+            "title": "Gewerbesteuer",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 1
+          },
+          "20": {
+            "title": "Projekte gegen Antisemitismus",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 1
+          },
+          "21": {
+            "title": "Tempo 30",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 1
+          },
+          "22": {
+            "title": "Sozialwohnungen für Deutsche",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 1,
+            "total": 1
+          },
+          "23": {
+            "title": "Führungspositionen",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 1
+          },
+          "24": {
+            "title": "Forschung für militärische Zwecke",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 1,
+            "total": 1
+          },
+          "25": {
+            "title": "Gemeinsamer Unterricht",
+            "JA": 0,
+            "NEUTRAL": 1,
+            "NEIN": 0,
+            "total": 1
+          },
+          "26": {
+            "title": "Aufarbeitung der Kolonialgeschichte",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 1
+          },
+          "27": {
+            "title": "Schuldenabbau",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 1,
+            "total": 1
+          },
+          "28": {
+            "title": "Taser für die Polizei",
+            "JA": 0,
+            "NEUTRAL": 1,
+            "NEIN": 0,
+            "total": 1
+          },
+          "29": {
+            "title": "Entgeltfreier ÖPNV",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 1
+          },
+          "30": {
+            "title": "Sammelunterkünfte",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 1,
+            "total": 1
+          },
+          "31": {
+            "title": "Kostenlose Endgeräte",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 1,
+            "total": 1
+          },
+          "32": {
+            "title": "Vermummungsverbot auf Demonstrationen",
+            "JA": 0,
+            "NEUTRAL": 1,
+            "NEIN": 0,
+            "total": 1
+          },
+          "33": {
+            "title": "Leerstehende Mietwohnungen",
+            "JA": 0,
+            "NEUTRAL": 1,
+            "NEIN": 0,
+            "total": 1
+          },
+          "34": {
+            "title": "Fachkräfte aus dem Ausland",
+            "JA": 0,
+            "NEUTRAL": 1,
+            "NEIN": 0,
+            "total": 1
+          },
+          "35": {
+            "title": "Drogenkonsumräume",
+            "JA": 1,
+            "NEUTRAL": 0,
+            "NEIN": 0,
+            "total": 1
+          },
+          "36": {
+            "title": "Untersagen von Schreibweisen",
+            "JA": 0,
+            "NEUTRAL": 1,
+            "NEIN": 0,
+            "total": 1
+          },
+          "37": {
+            "title": "Gesichtserkennung",
+            "JA": 0,
+            "NEUTRAL": 0,
+            "NEIN": 1,
+            "total": 1
+          },
+          "38": {
+            "title": "Landstrom",
+            "JA": 0,
+            "NEUTRAL": 1,
+            "NEIN": 0,
+            "total": 1
+          }
+        },
+        "parties": {
+          "Die Linke": {
+            "totalPercentage": 53,
+            "count": 1,
+            "firstPlace": 1,
+            "secondPlace": 0,
+            "positions": {
+              "1": 1
+            }
+          },
+          "BSW": {
+            "totalPercentage": 53,
+            "count": 1,
+            "firstPlace": 0,
+            "secondPlace": 1,
+            "positions": {
+              "2": 1
+            }
+          },
+          "GRÜNE": {
+            "totalPercentage": 47,
+            "count": 1,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "3": 1
+            }
+          },
+          "Die PARTEI": {
+            "totalPercentage": 47,
+            "count": 1,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "4": 1
+            }
+          },
+          "Volt": {
+            "totalPercentage": 47,
+            "count": 1,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "5": 1
+            }
+          },
+          "ÖDP": {
+            "totalPercentage": 47,
+            "count": 1,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "6": 1
+            }
+          },
+          "Tierschutzpartei": {
+            "totalPercentage": 45,
+            "count": 1,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "7": 1
+            }
+          },
+          "DieWahl - WFG": {
+            "totalPercentage": 45,
+            "count": 1,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "8": 1
+            }
+          },
+          "FDP": {
+            "totalPercentage": 39,
+            "count": 1,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "9": 1
+            }
+          },
+          "SPD": {
+            "totalPercentage": 34,
+            "count": 1,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "10": 1
+            }
+          },
+          "FREIE WÄHLER": {
+            "totalPercentage": 34,
+            "count": 1,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "11": 1
+            }
+          },
+          "DAVA-Hamburg": {
+            "totalPercentage": 32,
+            "count": 1,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "12": 1
+            }
+          },
+          "NPD": {
+            "totalPercentage": 26,
+            "count": 1,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "13": 1
+            }
+          },
+          "CDU": {
+            "totalPercentage": 24,
+            "count": 1,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "14": 1
+            }
+          },
+          "BÜNDNIS DEUTSCHLAND": {
+            "totalPercentage": 24,
+            "count": 1,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "15": 1
+            }
+          },
+          "AfD": {
+            "totalPercentage": 21,
+            "count": 1,
+            "firstPlace": 0,
+            "secondPlace": 0,
+            "positions": {
+              "16": 1
+            }
+          }
+        }
+      }
+    },
+    "currentStart": {
+      "startedAt": "2026-10-05T07:11:57.665Z",
+      "totalValid": 12,
+      "byVariant": {
+        "cocktail": 5,
+        "wine": 4,
+        "ice": 1,
+        "nonalcoholic": 2
+      },
+      "invalid": {
+        "aborted": 1,
+        "testMode": 0
+      },
+      "byElection": {
+        "mv26": {
+          "questions": {
+            "1": {
+              "title": "Ferienwohnungen",
+              "JA": 5,
+              "NEUTRAL": 5,
+              "NEIN": 2,
+              "total": 12
+            },
+            "2": {
+              "title": "Windkraftanlagen",
+              "JA": 10,
+              "NEUTRAL": 2,
+              "NEIN": 0,
+              "total": 12
+            },
+            "3": {
+              "title": "Militärschiffe",
+              "JA": 2,
+              "NEUTRAL": 4,
+              "NEIN": 6,
+              "total": 12
+            },
+            "4": {
+              "title": "Waldflächen",
+              "JA": 9,
+              "NEUTRAL": 0,
+              "NEIN": 3,
+              "total": 12
+            },
+            "5": {
+              "title": "Handyverbot",
+              "JA": 6,
+              "NEUTRAL": 2,
+              "NEIN": 4,
+              "total": 12
+            },
+            "6": {
+              "title": "Schiene vor Straße",
+              "JA": 7,
+              "NEUTRAL": 3,
+              "NEIN": 2,
+              "total": 12
+            },
+            "7": {
+              "title": "Nord-Stream-Pipelines",
+              "JA": 3,
+              "NEUTRAL": 3,
+              "NEIN": 6,
+              "total": 12
+            },
+            "8": {
+              "title": "Deutschkurse",
+              "JA": 12,
+              "NEUTRAL": 0,
+              "NEIN": 0,
+              "total": 12
+            },
+            "9": {
+              "title": "Rundfunkbeiträge",
+              "JA": 5,
+              "NEUTRAL": 2,
+              "NEIN": 5,
+              "total": 12
+            },
+            "10": {
+              "title": "Nutzung von KI",
+              "JA": 0,
+              "NEUTRAL": 5,
+              "NEIN": 7,
+              "total": 12
+            },
+            "11": {
+              "title": "Geschlechtliche und sexuelle Vielfalt",
+              "JA": 10,
+              "NEUTRAL": 0,
+              "NEIN": 2,
+              "total": 12
+            },
+            "12": {
+              "title": "Landwirtschaftsflächen des Landes",
+              "JA": 6,
+              "NEUTRAL": 5,
+              "NEIN": 1,
+              "total": 12
+            },
+            "13": {
+              "title": "Videoüberwachung",
+              "JA": 6,
+              "NEUTRAL": 4,
+              "NEIN": 2,
+              "total": 12
+            },
+            "14": {
+              "title": "Volksentscheide",
+              "JA": 4,
+              "NEUTRAL": 6,
+              "NEIN": 2,
+              "total": 12
+            },
+            "15": {
+              "title": "Schüler-Ticket",
+              "JA": 11,
+              "NEUTRAL": 1,
+              "NEIN": 0,
+              "total": 12
+            },
+            "16": {
+              "title": "Untersuchungsausschuss",
+              "JA": 5,
+              "NEUTRAL": 4,
+              "NEIN": 3,
+              "total": 12
+            },
+            "17": {
+              "title": "Klimaneutralität",
+              "JA": 9,
+              "NEUTRAL": 2,
+              "NEIN": 1,
+              "total": 12
+            },
+            "18": {
+              "title": "Bundeswehreinrichtungen",
+              "JA": 4,
+              "NEUTRAL": 3,
+              "NEIN": 5,
+              "total": 12
+            },
+            "19": {
+              "title": "Religionsunterricht",
+              "JA": 7,
+              "NEUTRAL": 1,
+              "NEIN": 4,
+              "total": 12
+            },
+            "20": {
+              "title": "Aufträge des Landes",
+              "JA": 3,
+              "NEUTRAL": 6,
+              "NEIN": 3,
+              "total": 12
+            },
+            "21": {
+              "title": "Bezahlkarte für Asylsuchende",
+              "JA": 6,
+              "NEUTRAL": 2,
+              "NEIN": 4,
+              "total": 12
+            },
+            "22": {
+              "title": "Ladestationen für E-Autos",
+              "JA": 9,
+              "NEUTRAL": 2,
+              "NEIN": 1,
+              "total": 12
+            },
+            "23": {
+              "title": "Bodycams",
+              "JA": 12,
+              "NEUTRAL": 0,
+              "NEIN": 0,
+              "total": 12
+            },
+            "24": {
+              "title": "Förderschulen",
+              "JA": 10,
+              "NEUTRAL": 2,
+              "NEIN": 0,
+              "total": 12
+            },
+            "25": {
+              "title": "Ökologische Landwirtschaft",
+              "JA": 11,
+              "NEUTRAL": 1,
+              "NEIN": 0,
+              "total": 12
+            },
+            "26": {
+              "title": "Kürzungen der Grundsicherung",
+              "JA": 2,
+              "NEUTRAL": 4,
+              "NEIN": 6,
+              "total": 12
+            },
+            "27": {
+              "title": "Demokratiebildung",
+              "JA": 11,
+              "NEUTRAL": 0,
+              "NEIN": 1,
+              "total": 12
+            },
+            "28": {
+              "title": "Drug-Checking",
+              "JA": 11,
+              "NEUTRAL": 0,
+              "NEIN": 1,
+              "total": 12
+            },
+            "29": {
+              "title": "Migrantische Vereine",
+              "JA": 8,
+              "NEUTRAL": 2,
+              "NEIN": 2,
+              "total": 12
+            },
+            "30": {
+              "title": "Übergang zum Gymnasium",
+              "JA": 4,
+              "NEUTRAL": 2,
+              "NEIN": 6,
+              "total": 12
+            },
+            "31": {
+              "title": "Sozialer Wohnungsbau",
+              "JA": 10,
+              "NEUTRAL": 2,
+              "NEIN": 0,
+              "total": 12
+            },
+            "32": {
+              "title": "Forschung für militärische Zwecke",
+              "JA": 2,
+              "NEUTRAL": 5,
+              "NEIN": 5,
+              "total": 12
+            },
+            "33": {
+              "title": "Ladenöffnungszeiten an Sonntagen",
+              "JA": 7,
+              "NEUTRAL": 2,
+              "NEIN": 3,
+              "total": 12
+            },
+            "34": {
+              "title": "Archäologisches Landesmuseum",
+              "JA": 5,
+              "NEUTRAL": 7,
+              "NEIN": 0,
+              "total": 12
+            },
+            "35": {
+              "title": "Regenbogenflagge",
+              "JA": 9,
+              "NEUTRAL": 2,
+              "NEIN": 1,
+              "total": 12
+            },
+            "36": {
+              "title": "Wolfsbestand",
+              "JA": 1,
+              "NEUTRAL": 4,
+              "NEIN": 7,
+              "total": 12
+            },
+            "37": {
+              "title": "Bürgschaften für Schiffsbau",
+              "JA": 3,
+              "NEUTRAL": 6,
+              "NEIN": 3,
+              "total": 12
+            },
+            "38": {
+              "title": "Nutzungvon Mooren",
+              "JA": 7,
+              "NEUTRAL": 2,
+              "NEIN": 3,
+              "total": 12
+            }
+          },
+          "parties": {
+            "DIE LINKE": {
+              "totalPercentage": 676,
+              "count": 12,
+              "firstPlace": 5,
+              "secondPlace": 0,
+              "positions": {
+                "1": 5,
+                "3": 1,
+                "4": 2,
+                "6": 2,
+                "12": 1,
+                "13": 1
+              }
+            },
+            "Piraten": {
+              "totalPercentage": 707,
+              "count": 12,
+              "firstPlace": 2,
+              "secondPlace": 2,
+              "positions": {
+                "1": 2,
+                "2": 2,
+                "3": 5,
+                "4": 1,
+                "6": 1,
+                "8": 1
+              }
+            },
+            "ÖDP": {
+              "totalPercentage": 656,
+              "count": 12,
+              "firstPlace": 1,
+              "secondPlace": 1,
+              "positions": {
+                "1": 1,
+                "2": 1,
+                "3": 1,
+                "4": 1,
+                "5": 3,
+                "7": 2,
+                "8": 1,
+                "10": 1,
+                "16": 1
+              }
+            },
+            "KPD": {
+              "totalPercentage": 592,
+              "count": 12,
+              "firstPlace": 0,
+              "secondPlace": 1,
+              "positions": {
+                "2": 1,
+                "4": 1,
+                "6": 1,
+                "7": 3,
+                "9": 1,
+                "11": 1,
+                "13": 1,
+                "14": 2,
+                "19": 1
+              }
+            },
+            "GRÜNE": {
+              "totalPercentage": 614,
+              "count": 12,
+              "firstPlace": 0,
+              "secondPlace": 0,
+              "positions": {
+                "4": 1,
+                "5": 1,
+                "7": 3,
+                "8": 5,
+                "9": 2
+              }
+            },
+            "Volt": {
+              "totalPercentage": 662,
+              "count": 12,
+              "firstPlace": 0,
+              "secondPlace": 1,
+              "positions": {
+                "2": 1,
+                "4": 1,
+                "5": 4,
+                "6": 3,
+                "10": 1,
+                "11": 1,
+                "14": 1
+              }
+            },
+            "PDF": {
+              "totalPercentage": 639,
+              "count": 12,
+              "firstPlace": 0,
+              "secondPlace": 1,
+              "positions": {
+                "2": 1,
+                "4": 1,
+                "5": 2,
+                "6": 2,
+                "7": 2,
+                "8": 2,
+                "9": 1,
+                "12": 1
+              }
+            },
+            "FREIE WÄHLER": {
+              "totalPercentage": 533,
+              "count": 12,
+              "firstPlace": 0,
+              "secondPlace": 0,
+              "positions": {
+                "5": 1,
+                "8": 1,
+                "9": 4,
+                "10": 2,
+                "11": 2,
+                "12": 2
+              }
+            },
+            "CDU": {
+              "totalPercentage": 425,
+              "count": 12,
+              "firstPlace": 0,
+              "secondPlace": 1,
+              "positions": {
+                "2": 1,
+                "9": 1,
+                "12": 2,
+                "13": 1,
+                "14": 1,
+                "15": 2,
+                "16": 2,
+                "17": 2
+              }
+            },
+            "Tierschutzpartei": {
+              "totalPercentage": 684,
+              "count": 12,
+              "firstPlace": 2,
+              "secondPlace": 2,
+              "positions": {
+                "1": 2,
+                "2": 2,
+                "3": 4,
+                "4": 1,
+                "9": 1,
+                "10": 1,
+                "15": 1
+              }
+            },
+            "Bündnis C": {
+              "totalPercentage": 545,
+              "count": 12,
+              "firstPlace": 0,
+              "secondPlace": 0,
+              "positions": {
+                "4": 2,
+                "10": 3,
+                "11": 5,
+                "12": 1,
+                "14": 1
+              }
+            },
+            "WLD": {
+              "totalPercentage": 489,
+              "count": 12,
+              "firstPlace": 1,
+              "secondPlace": 0,
+              "positions": {
+                "1": 1,
+                "6": 1,
+                "7": 1,
+                "12": 2,
+                "13": 1,
+                "14": 3,
+                "15": 2,
+                "17": 1
+              }
+            },
+            "AfD": {
+              "totalPercentage": 295,
+              "count": 12,
+              "firstPlace": 0,
+              "secondPlace": 0,
+              "positions": {
+                "7": 1,
+                "13": 2,
+                "18": 3,
+                "19": 6
+              }
+            },
+            "Die PARTEI": {
+              "totalPercentage": 664,
+              "count": 12,
+              "firstPlace": 1,
+              "secondPlace": 3,
+              "positions": {
+                "1": 1,
+                "2": 3,
+                "4": 1,
+                "5": 1,
+                "6": 2,
+                "10": 1,
+                "11": 1,
+                "13": 1,
+                "14": 1
+              }
+            },
+            "Handwerker Partei": {
+              "totalPercentage": 352,
+              "count": 12,
+              "firstPlace": 0,
+              "secondPlace": 0,
+              "positions": {
+                "9": 1,
+                "15": 2,
+                "16": 2,
+                "17": 3,
+                "18": 4
+              }
+            },
+            "Team Freiheit": {
+              "totalPercentage": 300,
+              "count": 12,
+              "firstPlace": 0,
+              "secondPlace": 0,
+              "positions": {
+                "16": 3,
+                "17": 3,
+                "18": 2,
+                "19": 4
+              }
+            },
+            "SPD": {
+              "totalPercentage": 502,
+              "count": 12,
+              "firstPlace": 0,
+              "secondPlace": 0,
+              "positions": {
+                "3": 1,
+                "8": 1,
+                "9": 1,
+                "10": 3,
+                "11": 1,
+                "12": 1,
+                "13": 1,
+                "15": 2,
+                "17": 1
+              }
+            },
+            "FDP": {
+              "totalPercentage": 399,
+              "count": 12,
+              "firstPlace": 0,
+              "secondPlace": 0,
+              "positions": {
+                "8": 1,
+                "11": 1,
+                "13": 1,
+                "14": 3,
+                "15": 2,
+                "16": 2,
+                "18": 2
+              }
+            },
+            "BSW": {
+              "totalPercentage": 410,
+              "count": 12,
+              "firstPlace": 0,
+              "secondPlace": 0,
+              "positions": {
+                "12": 2,
+                "13": 3,
+                "15": 1,
+                "16": 2,
+                "17": 2,
+                "18": 1,
+                "19": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

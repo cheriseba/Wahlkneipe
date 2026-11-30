@@ -1,0 +1,122 @@
+Zutat,Kategorie,Süß,Sauer,Herb,Kräftig,Gewichtungsfaktor,Standardmenge,Einheit
+Agavendicksaft,SWEET,5,0,0,1,"0,35",1,cl
+Ahoi-Brause,FLAVOR,4,5,0,2,"0,4",1,Stück
+Ahornsirup,SWEET,5,0,1,2,"0,35","1,5",cl
+Ahornsirup,MODIFIER,5,0,1,2,"0,3",1,cl
+Alkoholfreier Sekt,BASE,2,3,1,2,"0,15",6,cl
+Almdudler,LENGTH,4,1,2,1,"0,12",8,cl
+Ananassaft,BASE,5,2,0,2,"0,18",6,cl
+Apfelessig,ACID,0,4,3,4,"0,15",2,cl
+Apfelmus,FLAVOR,3,3,0,1,"0,15",2,TL
+Apfelsaft,BASE,3,2,0,1,"0,15",6,cl
+Apfelschorle,LENGTH,3,2,0,1,"0,1",8,cl
+Aquafaba,CREAMY,0,0,0,1,"0,05",3,cl
+Bananensaft,BASE,5,0,0,2,"0,2",6,cl
+Basilikum,FLAVOR,0,0,2,3,"0,3",4,Blätter
+Beerensirup,MODIFIER,5,3,0,1,"0,25",1,cl
+Birnensaft,BASE,4,1,0,1,"0,12",6,cl
+Bitter Lemon,LENGTH,3,3,4,1,"0,15",8,cl
+Blutorangensaft,ACID,3,3,1,2,"0,25",2,cl
+Brausepulver,FLAVOR,4,5,0,2,"0,5",1,Prise
+Bunte Streusel,FLAVOR,5,0,0,0,"0,1",1,Prise
+Chaisirup,MODIFIER,4,1,3,3,"0,3",1,cl
+Chili-Scheibe,FLAVOR,0,0,1,5,"0,9",1,Scheibe
+Club Mate,LENGTH,3,1,3,2,"0,15",8,cl
+Cocktailkirsche,FLAVOR,5,0,0,1,"0,15",1,Stück
+Cola,LENGTH,4,1,0,2,"0,1",8,cl
+Cranberrysaft,ACID,3,4,2,2,"0,25",2,cl
+Eistee Pfirsich,LENGTH,4,1,1,1,"0,1",8,cl
+Eistee Zitrone,LENGTH,3,3,1,1,"0,1",8,cl
+Erdbeere,FLAVOR,3,2,0,1,"0,1",1,Stück
+Erdbeereis,CREAMY,5,2,0,2,"0,25",1,Kugel
+Erdbeersirup,SWEET,5,2,0,1,"0,3","1,5",cl
+Espresso,FLAVOR,1,0,5,5,"0,8",3,cl
+Fanta,LENGTH,5,2,0,1,"0,1",8,cl
+Fassbrause,LENGTH,3,3,1,1,"0,1",8,cl
+Früchtetee,BASE,1,3,0,1,"0,1",6,cl
+Ginger Ale,LENGTH,3,1,0,1,"0,1",8,cl
+Ginger Beer,LENGTH,3,1,2,3,"0,2",8,cl
+Granatapfelsaft,ACID,3,4,1,2,"0,3",2,cl
+Granatapfelsirup,SWEET,5,3,0,1,"0,3","1,5",cl
+Grapefruitsaft,ACID,1,4,4,2,"0,3",3,cl
+Grapefruitsaft,ACID,1,4,4,2,"0,3",2,cl
+Grenadine,MODIFIER,5,2,0,1,"0,3",1,cl
+Grüner Tee,BASE,0,0,3,2,"0,12",6,cl
+Gummibärchen,FLAVOR,5,1,0,1,"0,15",3,Stück
+Gurkenscheibe,FLAVOR,0,0,0,1,"0,08",2,Scheiben
+Hafermilch,CREAMY,1,0,0,1,"0,05",5,cl
+Heidelbeeren,FLAVOR,2,2,0,1,"0,08",4,Stück
+Himbeeren,FLAVOR,2,3,0,1,"0,1",2,Stück
+Himbeeressig,ACID,1,4,2,3,"0,15",2,cl
+Himbeersirup,SWEET,5,3,0,1,"0,3","1,5",cl
+Holunderblütensirup,SWEET,5,1,0,1,"0,3","1,5",cl
+Holunderblütensirup,MODIFIER,5,1,0,1,"0,3",1,cl
+Honig,SWEET,5,0,0,2,"0,35",1,cl
+Ingwer,FLAVOR,1,1,2,4,"0,5",2,Scheiben
+Ingwersirup,MODIFIER,5,1,2,3,"0,4",1,cl
+Johannisbeersaft,ACID,2,5,2,3,"0,3",2,cl
+Kakaopulver,FLAVOR,1,0,4,3,"0,5",1,Prise
+Kamillentee,BASE,0,0,1,1,"0,1",6,cl
+Karamellsirup,SWEET,5,0,0,2,"0,3","1,5",cl
+Karamellsirup,MODIFIER,5,0,1,2,"0,3","1,5",cl
+Kaugummisirup,SWEET,5,0,0,1,"0,4",1,cl
+Ketchup,FLAVOR,3,3,0,2,"0,5",1,TL
+Kinderpunsch,LENGTH,4,3,1,1,"0,12",8,cl
+Kirschsaft,BASE,3,3,1,2,"0,18",6,cl
+Kokosmilch,CREAMY,2,0,0,1,"0,1",4,cl
+Kokossirup,SWEET,5,0,0,1,"0,3","1,5",cl
+Kokoswasser,LENGTH,1,0,0,1,"0,05",10,cl
+Kondensmilch,CREAMY,5,0,0,2,"0,2",2,cl
+Lavendelsirup,MODIFIER,4,0,2,2,"0,25",1,cl
+Limettensaft,ACID,0,5,1,3,"0,5",2,cl
+Limettenscheibe,FLAVOR,0,3,2,2,"0,1",1,Scheibe
+Malzbier,LENGTH,4,0,3,2,"0,18",8,cl
+Mandelsirup,SWEET,5,0,2,2,"0,4",1,cl
+Mangosaft,BASE,4,1,0,3,"0,18",6,cl
+Maracujasaft,ACID,3,5,0,3,"0,35",2,cl
+Maracujasirup,MODIFIER,5,3,0,2,"0,3",1,cl
+Marshmallows,FLAVOR,5,0,0,1,"0,15",4,Stück
+Meersalz,FLAVOR,0,0,0,3,"0,4",1,Prise
+Milch,CREAMY,1,0,0,1,"0,05",5,cl
+Minze,FLAVOR,0,0,1,3,"0,3",4,Blätter
+Multivitaminsaft,BASE,4,2,0,2,"0,15",6,cl
+Muskatnuss,FLAVOR,0,0,3,4,"0,7",1,Abrieb
+Orangensaft,BASE,3,2,0,2,"0,15",6,cl
+Orangenscheibe,FLAVOR,2,1,1,1,"0,1",1,Scheibe
+Orangenzeste,FLAVOR,0,0,4,3,"0,3",1,Stück
+Oreo,FLAVOR,5,0,1,2,"0,2",1,EL
+Pfefferminzsirup,MODIFIER,4,0,1,3,"0,3",1,cl
+Pfefferminztee,BASE,0,0,2,3,"0,12",6,cl
+Pfirsichsaft,BASE,4,1,0,2,"0,15",6,cl
+Puderzucker,FLAVOR,5,0,0,1,"0,2",1,TL
+Rhabarbersaft,ACID,1,5,2,3,"0,3",2,cl
+Rhabarberschorle,LENGTH,3,4,1,1,"0,1",8,cl
+Rosmarin,FLAVOR,0,0,3,3,"0,4",1,Zweig
+Rosmarinsirup,MODIFIER,3,0,3,3,"0,3",1,cl
+Salzstange,FLAVOR,1,0,0,1,"0,15",1,Stück
+Sanbitter,MODIFIER,3,1,5,3,"0,25",4,cl
+Sauerkirschsaft,ACID,2,4,2,3,"0,3",2,cl
+Schlagsahne,CREAMY,1,0,0,2,"0,1",3,cl
+Schoko-Eis,CREAMY,5,0,2,3,"0,25",1,Kugel
+Schokoladensirup,MODIFIER,5,0,2,2,"0,25",1,cl
+Schokosoße,SWEET,5,0,2,2,"0,35","1,5",cl
+Schwarzer Tee,BASE,0,0,4,3,"0,15",6,cl
+Soda / Sprudelwasser,LENGTH,0,0,0,0,"0,02",10,cl
+Spezi,LENGTH,4,1,1,2,"0,1",8,cl
+Sprite,LENGTH,4,3,0,1,"0,1",8,cl
+Sprühsahne,CREAMY,4,0,0,1,"0,1",1,Haube
+Tabasco,FLAVOR,0,3,1,5,1,2,Drops
+Tonic Water,LENGTH,3,1,5,1,"0,15",8,cl
+Traubensaft,BASE,5,1,1,2,"0,18",6,cl
+Vanilleeis,CREAMY,5,0,0,2,"0,25",1,Kugel
+Vanillesirup,SWEET,5,0,0,1,"0,3","1,5",cl
+Verjus,ACID,1,4,2,2,"0,2",2,cl
+Waldmeistersirup,SWEET,4,1,2,2,"0,3","1,5",cl
+Worcestersauce,FLAVOR,1,3,2,4,"0,6",2,Schuss
+Yuzusaft,ACID,1,5,1,3,"0,3",2,cl
+Zimt,FLAVOR,2,0,1,3,"0,6",1,Prise
+Zitronenmelisse,FLAVOR,0,2,1,2,"0,25",3,Blätter
+Zitronensaft,ACID,0,5,1,3,"0,5",2,cl
+Zitronenscheibe,FLAVOR,0,3,2,2,"0,1",1,Scheibe
+Zitronenzeste,FLAVOR,0,3,4,3,"0,3",1,Stück
+Zuckersirup,SWEET,5,0,0,1,"0,3","1,5",cl
