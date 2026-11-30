@@ -2135,6 +2135,7 @@ body.portfolio-embedded .question-rule {
 
 body.portfolio-embedded #question {
   margin-top: clamp(20px, 4vh, 32px);
+  font-size: clamp(1.6rem, 3.8vw, 4rem);
 }
 
 body.portfolio-embedded .progress-area {

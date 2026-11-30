@@ -30,7 +30,9 @@ Nur wenn die Webseite als iframe mit `?portfolio=1` geladen wird, aktiviert
 Die Klasse `portfolio-embedded` aktiviert ausschließlich im eingebetteten Spiel
 ein kompakteres Versionsmenü mit dauerhaft sichtbarer Menüsteuerung. Die
 Fragenlinie wird innerhalb der tatsächlichen Inhaltsbreite bemessen, damit Info
-und Gewichtung nicht über den rechten Rand hinauslaufen. Digitale Bons übernehmen
+und Gewichtung nicht über den rechten Rand hinauslaufen. Eine etwas größere
+Frageschrift gleicht den höheren Portfolio-Blickausschnitt mit sichtbarem
+Automatenschriftzug aus; die eigenständige Ansicht bleibt unverändert. Digitale Bons übernehmen
 zusätzlich die originalen `@font-face`-Definitionen mit absoluten Schrift-URLs;
 die vorhandene Bradley-Hand-Datei wird entsprechend ihrem WOFF-Format geladen.
 
@@ -42,7 +44,7 @@ Menübedienung und blockierte Antworten senden dieses Signal nicht.
 Ohne aktive Einbettung bleibt der Aufruf ohne Wirkung; Geräteklänge und Druckablauf
 des eigenständigen Spiels werden nicht ersetzt.
 
-Die Dateien `portfolio-bridge.js`, `index.html` und `script.js` gemeinsam auf
+Die Dateien `portfolio-bridge.js`, `index.html`, `style.css` und `script.js` gemeinsam auf
 GitHub Pages veröffentlichen. Bridge-Prüfungen ohne zusätzliche Abhängigkeiten:
 
 ```sh
