@@ -3407,6 +3407,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     state.userAnswers.push(answer);
+    window.portfolioBridge?.answerAccepted?.();
 
     state.currentQuestionIndex += 1;
 

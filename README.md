@@ -34,6 +34,14 @@ und Gewichtung nicht über den rechten Rand hinauslaufen. Digitale Bons überneh
 zusätzlich die originalen `@font-face`-Definitionen mit absoluten Schrift-URLs;
 die vorhandene Bradley-Hand-Datei wird entsprechend ihrem WOFF-Format geladen.
 
+Die zwei Wahlkarten auf dem ersten Bildschirm bleiben kompakt, statt wie die
+vollständige Versionsauswahl die gesamte verfügbare Menühöhe auszufüllen.
+`portfolioBridge.answerAccepted()` meldet nach einer angenommenen Quizantwort
+`type: "answer"` an das verbundene Portfolio. Dort wird der kurze Klick abgespielt.
+Menübedienung und blockierte Antworten senden dieses Signal nicht.
+Ohne aktive Einbettung bleibt der Aufruf ohne Wirkung; Geräteklänge und Druckablauf
+des eigenständigen Spiels werden nicht ersetzt.
+
 Die Dateien `portfolio-bridge.js`, `index.html` und `script.js` gemeinsam auf
 GitHub Pages veröffentlichen. Bridge-Prüfungen ohne zusätzliche Abhängigkeiten:
 

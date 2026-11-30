@@ -137,6 +137,9 @@
 
   window.portfolioBridge = Object.freeze({
     get active() { return enabled && parentOrigin !== null && gameReady; },
+    answerAccepted() {
+      if (this.active) send("answer");
+    },
     markReady() {
       gameReady = true;
       loadError = null;

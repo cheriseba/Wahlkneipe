@@ -81,3 +81,15 @@ test("the bridge waits for loaded game data before acknowledging controls", () =
   bridge.window.portfolioBridge.markReady();
   assert.equal(bridge.sent[0].message.type, "ready");
 });
+
+test("accepted answers notify only a connected opt-in parent", () => {
+  const standalone = loadBridge({ embedded: false });
+  standalone.window.portfolioBridge.answerAccepted();
+  assert.equal(standalone.sent.length, 0);
+  const bridge = loadBridge();
+  bridge.window.portfolioBridge.answerAccepted();
+  assert.equal(bridge.sent.length, 0);
+  bridge.message({ type: "connect" });
+  bridge.window.portfolioBridge.answerAccepted();
+  assert.equal(bridge.sent[1].message.type, "answer");
+});

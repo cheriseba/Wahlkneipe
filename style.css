@@ -2094,6 +2094,12 @@ body.portfolio-embedded .edition-option-title {
   font-size: clamp(12px, 1.9vw, 20px);
 }
 
+body.portfolio-embedded .edition-options:has([data-election-id]) {
+  flex: 0 1 auto;
+  grid-auto-rows: minmax(72px, 18vh);
+  margin: auto 0;
+}
+
 body.portfolio-embedded .edition-option-status {
   font-size: clamp(10px, 1.4vw, 14px);
 }
