@@ -3258,7 +3258,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const headingWidth = elements.questionHeading.getBoundingClientRect().width;
     const titleWidth = elements.questionTitle.scrollWidth;
     const symbolSpace = 7.5 * parseFloat(getComputedStyle(document.documentElement).fontSize);
-    const availableWidth = elements.container.clientWidth;
+    const availableWidth = elements.questionBox.clientWidth;
     const ruleWidth = Math.min(
       availableWidth,
       Math.max(headingWidth, titleWidth + symbolSpace)

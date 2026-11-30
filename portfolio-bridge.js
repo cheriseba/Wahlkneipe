@@ -29,6 +29,7 @@
   }
 
   if (enabled) {
+    document.body.classList.add("portfolio-embedded");
     window.addEventListener("message", (event) => {
       if (event.source !== window.parent || event.data?.channel !== channel || !allowedOrigin(event.origin)) return;
       const message = event.data;
@@ -73,6 +74,16 @@
     }).join("\n");
   }
 
+  function receiptFontRules() {
+    return [...document.styleSheets]
+      .filter((sheet) => sheet.href && new URL(sheet.href).origin === location.origin)
+      .flatMap((sheet) => [...sheet.cssRules]
+        .filter((rule) => rule instanceof CSSFontFaceRule)
+        .map((rule) => rule.cssText.replace(/url\((["']?)(.*?)\1\)/g,
+          (_, quote, url) => `url("${new URL(url, sheet.href).href}")`)))
+      .join("\n");
+  }
+
   async function previewSection(section) {
     const cssUrl = new URL(section.cssFile, document.baseURI);
     if (cssUrl.origin !== location.origin || !cssUrl.pathname.includes("/Data/versionen/") ||
@@ -81,7 +92,7 @@
     if (!response.ok) throw new Error("Bon-Gestaltung konnte nicht geladen werden: " + response.status);
     const stylesheet = new CSSStyleSheet();
     stylesheet.replaceSync(await response.text());
-    const css = printRules(stylesheet.cssRules);
+    const css = receiptFontRules() + "\n" + printRules(stylesheet.cssRules);
     const base = document.baseURI.replace(/&/g, "&amp;").replace(/"/g, "&quot;");
     const classes = (section.className || "receipt").replace(/[^a-zA-Z0-9_ -]/g, "");
     const html = `<!doctype html><html lang="de"><head><meta charset="utf-8"><base href="${base}"><style>${css}</style></head><body><div class="container"><div id="results-container" class="evaluation"><div id="cocktail-recipe" class="${classes}">${section.html}</div></div></div></body></html>`;

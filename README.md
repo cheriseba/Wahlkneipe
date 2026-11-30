@@ -27,6 +27,13 @@ Nur wenn die Webseite als iframe mit `?portfolio=1` geladen wird, aktiviert
   Die Bridge ersetzt weder `receiptPrinter` noch Electron-Preload, IPC oder
   Druckkonfiguration und speichert keine zusätzlichen Antworten.
 
+Die Klasse `portfolio-embedded` aktiviert ausschließlich im eingebetteten Spiel
+ein kompakteres Versionsmenü mit dauerhaft sichtbarer Menüsteuerung. Die
+Fragenlinie wird innerhalb der tatsächlichen Inhaltsbreite bemessen, damit Info
+und Gewichtung nicht über den rechten Rand hinauslaufen. Digitale Bons übernehmen
+zusätzlich die originalen `@font-face`-Definitionen mit absoluten Schrift-URLs;
+die vorhandene Bradley-Hand-Datei wird entsprechend ihrem WOFF-Format geladen.
+
 Die Dateien `portfolio-bridge.js`, `index.html` und `script.js` gemeinsam auf
 GitHub Pages veröffentlichen. Bridge-Prüfungen ohne zusätzliche Abhängigkeiten:
 

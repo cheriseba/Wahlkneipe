@@ -16,6 +16,7 @@ function loadBridge({ embedded = true, optedIn = true, ready = true } = {}) {
   };
   if (!embedded) window.parent = window;
   const document = {
+    body: { classList: { add: () => {} } },
     addEventListener: () => {},
     dispatchEvent: (event) => events.push(event),
   };
