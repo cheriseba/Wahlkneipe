@@ -165,6 +165,7 @@ document.addEventListener("DOMContentLoaded", () => {
       initializeAdminStartSession();
       renderElectionOptions();
       showEditionMenu();
+      window.portfolioBridge?.markReady();
     } catch (error) {
       showLoadError(error);
     }
@@ -3674,6 +3675,20 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   async function printReceiptSections(receiptSections) {
+    if (window.portfolioBridge?.active) {
+      try {
+        await window.portfolioBridge.showReceipts(receiptSections.map((section) => ({
+          ...section,
+          className: elements.cocktailRecipe.className,
+        })));
+        hidePrintingOverlay();
+        showModeMenu();
+      } catch (error) {
+        hidePrintingOverlay();
+        showLoadError(error);
+      }
+      return;
+    }
     for (const section of receiptSections) {
       setReceiptStylesheet(section.cssFile, state.activeVersion?.id);
       elements.cocktailRecipe.innerHTML = section.html;
@@ -3699,6 +3714,21 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   async function printReceipt(sectionHtml = elements.cocktailRecipe.innerHTML) {
+    if (window.portfolioBridge?.active) {
+      try {
+        await window.portfolioBridge.showReceipts([{
+          html: sectionHtml,
+          cssFile: elements.receiptThemeLink.href,
+          className: elements.cocktailRecipe.className,
+        }]);
+        hidePrintingOverlay();
+        showModeMenu();
+      } catch (error) {
+        hidePrintingOverlay();
+        showLoadError(error);
+      }
+      return;
+    }
     if (!window.receiptPrinter || typeof window.receiptPrinter.hasPrinter !== "function") {
       showModeMenu();
       return;
@@ -4965,6 +4995,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function showLoadError(error) {
+    window.portfolioBridge?.reportError("Das Spiel konnte die benötigten Daten nicht laden. Bitte erneut laden.");
     elements.startScreen.style.display = "grid";
     elements.container.style.display = "none";
     window.alert("Fehler beim Laden der Daten: " + error.message);
